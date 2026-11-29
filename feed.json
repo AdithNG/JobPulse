@@ -1,6 +1,86 @@
 {
- "updatedAt": "2026-11-28T22:59:12.733Z",
+ "updatedAt": "2026-11-29T03:40:16.819Z",
  "jobs": [
+  {
+   "key": "simplify:078a0d59-f760-49ed-85e4-bee8ad39b32e",
+   "company": "PayPal",
+   "title": "Software Engineer Intern",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer-Intern---Summer-2027_R0138586",
+   "locations": [
+    "Austin, TX",
+    "San Jose, CA",
+    "Chicago, IL"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1795917961000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1795923615314
+  },
+  {
+   "key": "simplify:6ddc96e7-7a03-45dd-8835-d381761c26d0",
+   "company": "PayPal",
+   "title": "Machine Learning Engineer Intern",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-Intern---Summer-2027_R0138581",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1795917961000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1795923615314
+  },
+  {
+   "key": "simplify:243281e3-c7a9-42b8-a213-52ebfb710113",
+   "company": "PayPal",
+   "title": "Mobile Engineer Intern",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Mobile-Engineer-Intern---Summer-2027_R0138583",
+   "locations": [
+    "Austin, TX",
+    "San Jose, CA",
+    "Chicago, IL"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1795917961000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1795923615314
+  },
+  {
+   "key": "simplify:17a13553-3723-4841-bb49-b6cbc0c78591",
+   "company": "TTM Technologies",
+   "title": "Software Engineer Intern",
+   "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Software-Engineering-Internship_R17948",
+   "locations": [
+    "Farmingdale, NY"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1795921468000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1795923615314
+  },
   {
    "key": "simplify:0325f9d7-8d9e-4452-ada0-84ace0a111dd",
    "company": "PTC",
@@ -5719,82 +5799,6 @@
    "matchedWords": [
     "infrastructure"
    ],
-   "firstSeen": 1794881863679
-  },
-  {
-   "key": "simplify:2d118061-4df0-42b0-bb7c-a4062ea46dd1",
-   "company": "Quest Analytics",
-   "title": "Software Engineer Intern - C# - ASP.NET",
-   "url": "https://jobs.lever.co/questanalytics/8e5758b7-6945-4c22-9f89-3d029ca9716f/apply",
-   "locations": [
-    "Overland Park, KS"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1794871621000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1794881863679
-  },
-  {
-   "key": "simplify:411d0068-e3dc-4f32-ba5d-69e7b4649fb8",
-   "company": "TikTok",
-   "title": "Client Security & Data Foundation Machine Learning Engineer Intern",
-   "url": "https://lifeattiktok.com/search/7708750900450134325",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1794870597000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1794881863679
-  },
-  {
-   "key": "simplify:271bf34b-9787-4363-aae3-dcbb2964bfc1",
-   "company": "Reliable Robotics",
-   "title": "Displays Software Engineer Intern",
-   "url": "https://jobs.ashbyhq.com/reliable-robotics/6112c488-7072-4ce3-8c0f-645faa0e7cf9/application?embed=true",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1794873454000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1794881863679
-  },
-  {
-   "key": "simplify:a636d4ab-c3a9-4cf8-8ee7-ebf8b6151781",
-   "company": "ServiceNow",
-   "title": "Forward Deployed Solution Engineer Intern",
-   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161936020",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1794873061000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
    "firstSeen": 1794881863679
   }
  ]
