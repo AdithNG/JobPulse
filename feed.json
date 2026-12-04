@@ -1,6 +1,143 @@
 {
- "updatedAt": "2026-12-04T09:41:02.178Z",
+ "updatedAt": "2026-12-04T18:24:50.888Z",
  "jobs": [
+  {
+   "key": "simplify:954f9373-fd46-49bf-abea-1414344ef13f",
+   "company": "Chick-fil-A",
+   "title": "Digital Transformation and Technology Software Engineer Intern - Summer 2027",
+   "url": "https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us",
+   "locations": [
+    "Atlanta, GA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1796398036000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1796408690013
+  },
+  {
+   "key": "simplify:f9cb0c16-8499-49f3-9846-6dc6e996a4fc",
+   "company": "CareBridge",
+   "title": "Engineering Intern",
+   "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Undergraduate-Intern---Summer-2027_JR209081-2",
+   "locations": [
+    "Indianapolis, IN",
+    "Richmond, VA",
+    "Chicago, IL"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1796397522000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1796408690013
+  },
+  {
+   "key": "simplify:b0b20f60-9759-4032-a983-b4a1caba9f3f",
+   "company": "CareBridge",
+   "title": "Engineering Graduate Intern",
+   "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Graduate-Intern---Summer-2027_JR209082-2",
+   "locations": [
+    "Indianapolis, IN",
+    "Richmond, VA",
+    "Chicago, IL"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1796397482000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1796408690013
+  },
+  {
+   "key": "simplify:dd1d239c-34c0-4547-acfd-78670f862c08",
+   "company": "Ralliant",
+   "title": "Software Engineer Intern",
+   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11383",
+   "locations": [
+    "Beaverton, OR"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1796400282000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1796408690013
+  },
+  {
+   "key": "simplify:b6727774-371f-44d5-bc4e-314ab5defaa4",
+   "company": "CrowdStrike",
+   "title": "Engineer 3 - OverWatch Labs",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Engineer-III--OverWatch-Labs--Remote-_R30760",
+   "locations": [
+    "Remote in USA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1796386881000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1796408690013
+  },
+  {
+   "key": "simplify:d48c43d0-bb2a-488e-981e-b4850f5087fe",
+   "company": "SimVentions",
+   "title": "Software Developer 1",
+   "url": "https://simventions.jibeapply.com/jobs/1769?icims=1&lang=en-us",
+   "locations": [
+    "Dahlgren, VA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1796397909000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1796408690013
+  },
+  {
+   "key": "simplify:069a1391-030d-413e-89d3-b446297502a3",
+   "company": "Eyebot",
+   "title": "Junior Vision Engineer",
+   "url": "https://jobs.ashbyhq.com/eyebot/77547a64-219f-4ed1-8aad-461021514cdc/application?embed=true",
+   "locations": [
+    "Boston, MA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1796398746000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1796408690013
+  },
   {
    "key": "simplify:e64dbfe8-ad5d-43aa-ad25-9be78813aadf",
    "company": "Mill",
@@ -5656,147 +5793,6 @@
    "score": 0,
    "matchedWords": [],
    "firstSeen": 1795299954385
-  },
-  {
-   "key": "simplify:7da54211-7443-4a5b-86bd-e49ac0409028",
-   "company": "Cadence Design Systems",
-   "title": "Software Engineer Recent Grad - Verification IP Team",
-   "url": "https://cadence.wd1.myworkdayjobs.com/University_Talent_NCG/job/SAN-JOSE/Software-Engineering--Verification-IP-Team--Recent-Grad-2026-_R55884",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1795274661000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1795282786643
-  },
-  {
-   "key": "simplify:7ad57a9d-6cf2-4dea-bbb4-f6ad41b8a491",
-   "company": "Walmart",
-   "title": "Software Engineer 3",
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-VIZIO-SERVICES-DENVER-CO-DENVER-Home-Office/XMLNAME--USA--Software-Engineer-III_R-2674054-1",
-   "locations": [
-    "Seattle, WA",
-    "Denver, CO"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1795274353000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1795282786643
-  },
-  {
-   "key": "simplify:1dcb493b-6303-4588-bbca-137c506354f5",
-   "company": "Affirm",
-   "title": "Software Engineer 1 - Backend - Streaming Infra",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8201469003",
-   "locations": [
-    "Remote in USA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1795230067000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 21,
-   "matchedWords": [
-    "backend"
-   ],
-   "firstSeen": 1795256269921
-  },
-  {
-   "key": "simplify:a8173e49-9529-464c-ac9f-d73516392948",
-   "company": "Toyota",
-   "title": "Software Engineer",
-   "url": "https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-Texas/Software-Engineer_10340846",
-   "locations": [
-    "Plano, TX"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1795230003000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1795256269921
-  },
-  {
-   "key": "simplify:63ecd76d-d1d6-46e9-a5eb-af36be00b584",
-   "company": "Fortive",
-   "title": "Associate, Data Analytics and Engineering Track",
-   "url": "https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/10881",
-   "locations": [
-    "Irvine, CA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1795254683000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1795256269921
-  },
-  {
-   "key": "simplify:1ce6ada2-5aa1-4d38-be28-f8fe2df04845",
-   "company": "Oracle",
-   "title": "Software Engineer New Grad - Oracle Cloud Infrastructure",
-   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350824",
-   "locations": [
-    "Nashville, TN"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1795216390000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 23,
-   "matchedWords": [
-    "cloud",
-    "infrastructure"
-   ],
-   "firstSeen": 1795229082184
-  },
-  {
-   "key": "simplify:6cb7e4b7-e534-4f0c-ad21-b6277cdbde16",
-   "company": "neurohire.ai",
-   "title": "Python Developer",
-   "url": "https://apply.workable.com/neurohire-dot-a-i/j/D9A059DF68/apply",
-   "locations": [
-    "Remote in USA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1795215971000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 14,
-   "matchedWords": [
-    "python"
-   ],
-   "firstSeen": 1795229082184
   }
  ]
 }
