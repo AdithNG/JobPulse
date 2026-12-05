@@ -1,6 +1,25 @@
 {
- "updatedAt": "2026-12-05T09:15:50.219Z",
+ "updatedAt": "2026-12-05T18:13:06.796Z",
  "jobs": [
+  {
+   "key": "simplify:d3b1b57b-fec7-4885-88e4-b966925bde6e",
+   "company": "Amentum",
+   "title": "C/C++ GUI Developer",
+   "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/Part-time-C-C---GUI-Developer_R0174735-3",
+   "locations": [
+    "Houston, TX"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1796469349000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1796494385957
+  },
   {
    "key": "simplify:f19abac7-34db-421e-bbfb-6b4bf288fca8",
    "company": "Starfish Space",
@@ -5769,25 +5788,6 @@
    "stretch": true,
    "sponsorship": "unknown",
    "posted": 1795449099000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1795485063981
-  },
-  {
-   "key": "simplify:bf7be755-266e-4016-ad50-096a56afdd42",
-   "company": "DraftKings",
-   "title": "Data Engineer Intern",
-   "url": "https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Boston-MA/Data-Engineer-Intern--Summer-2027-_JR15464",
-   "locations": [
-    "Boston, MA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1795476421000,
    "source": "SimplifyJobs internships",
    "fromAtsBoard": false,
    "score": 0,
