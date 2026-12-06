@@ -1,6 +1,63 @@
 {
- "updatedAt": "2026-12-06T07:52:43.888Z",
+ "updatedAt": "2026-12-06T16:58:10.557Z",
  "jobs": [
+  {
+   "key": "simplify:72fdb581-dddf-4c7d-8c01-c670db763cb4",
+   "company": "Skyworks",
+   "title": "Agentic Mixed-Signal Verification Platform Co-op",
+   "url": "https://careers.skyworksinc.com/job/Irvine-Agentic-Mixed-Signal-Verification-Platform-WinterSpring-Co-Op-(Jan-June-'27)-CA-92617/1433417400/?ats=successfactors",
+   "locations": [
+    "United States"
+   ],
+   "term": "Spring 2027",
+   "roleType": "co-op",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1796551245000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1796576289125
+  },
+  {
+   "key": "simplify:6fdf122b-0104-4446-9555-cc2d2eb22573",
+   "company": "Skyworks",
+   "title": "Data Engineering Co-op",
+   "url": "https://careers.skyworksinc.com/job/Irvine-Data-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1424302600/?ats=successfactors",
+   "locations": [
+    "United States"
+   ],
+   "term": "Summer 2027",
+   "roleType": "co-op",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1796551054000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1796576289125
+  },
+  {
+   "key": "simplify:35ea42df-d69b-4926-b15d-6c676e955727",
+   "company": "Skyworks",
+   "title": "Audio AI Engineer Intern",
+   "url": "https://careers.skyworksinc.com/job/Hillsboro-Audio-AI-Engineering-Intern-Summer-2027-OR-97006/1419829600/?ats=successfactors",
+   "locations": [
+    "Hillsboro, OR"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1796549610000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1796576289125
+  },
   {
    "key": "simplify:c08ecf7c-eb88-4543-842e-7c86506772c7",
    "company": "KLA",
@@ -5731,68 +5788,6 @@
    "score": 0,
    "matchedWords": [],
    "firstSeen": 1795521327010
-  },
-  {
-   "key": "simplify:554f65c8-7189-448f-98c8-ddc4539f0066",
-   "company": "DMC Engineering",
-   "title": "Entry Level Software Engineer",
-   "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5397642008",
-   "locations": [
-    "Seattle, WA",
-    "Chicago, IL"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1795516021000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1795521327010
-  },
-  {
-   "key": "simplify:f4ef9827-4f9e-4b9b-8359-e2c86ae192c9",
-   "company": "Lifeway",
-   "title": "Software Engineer Intern - Full Stack - Back-End",
-   "url": "https://hq-lifeway.icims.com/jobs/27217/job?mobile=true&needsRedirect=false",
-   "locations": [
-    "Remote in USA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1795476279000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 14,
-   "matchedWords": [
-    "full stack"
-   ],
-   "firstSeen": 1795485063981
-  },
-  {
-   "key": "simplify:5b7a91e8-86e8-400b-98fc-90a9793ab6e4",
-   "company": "Wyetech",
-   "title": "Software Engineer Level 0 - Full Stack Development",
-   "url": "https://wyetech.applytojob.com/apply/xzmg4UGLyj/SWE-0-Software-Engineer",
-   "locations": [
-    "Annapolis Junction, MD"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1795448022000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 14,
-   "matchedWords": [
-    "full stack"
-   ],
-   "firstSeen": 1795485063981
   }
  ]
 }
