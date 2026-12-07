@@ -1,6 +1,46 @@
 {
- "updatedAt": "2026-12-06T23:14:01.072Z",
+ "updatedAt": "2026-12-07T04:21:06.944Z",
  "jobs": [
+  {
+   "key": "simplify:edbf4aeb-48b7-49ac-8a65-ff792b907a33",
+   "company": "Hewlett Packard Enterprise",
+   "title": "Cloud Software Developer",
+   "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528",
+   "locations": [
+    "Sunnyvale, CA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1796610431000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 17,
+   "matchedWords": [
+    "cloud"
+   ],
+   "firstSeen": 1796617265965
+  },
+  {
+   "key": "simplify:d71cd200-2bb1-4962-a1e2-bb38d54cf3ce",
+   "company": "GlobalFoundries",
+   "title": "Systems Engineer",
+   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Systems-Engineer--2027-New-College-Graduate-_JR-2604084",
+   "locations": [
+    "Richardson, TX"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1796609898000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1796617265965
+  },
   {
    "key": "simplify:72fdb581-dddf-4c7d-8c01-c670db763cb4",
    "company": "Skyworks",
@@ -5744,45 +5784,6 @@
    "stretch": false,
    "sponsorship": "unknown",
    "posted": 1795506842000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1795521327010
-  },
-  {
-   "key": "simplify:63544628-eb67-4de6-ba3c-597d09cbf355",
-   "company": "Serko",
-   "title": "Software Engineer 1",
-   "url": "https://apply.workable.com/serko-ltd/j/2BD3D4F4DE/apply",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1795505762000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1795521327010
-  },
-  {
-   "key": "simplify:20ddf038-1fb9-4dd1-8fea-ff90c3309e1c",
-   "company": "Schneider Electric",
-   "title": "Engineer I - Software",
-   "url": "https://se.jibeapply.com/jobs/141336?icims=1&lang=en-us",
-   "locations": [
-    "Westmont, IL",
-    "Chicago, IL"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1795507212000,
    "source": "SimplifyJobs new-grad",
    "fromAtsBoard": false,
    "score": 0,
