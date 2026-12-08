@@ -1,6 +1,160 @@
 {
- "updatedAt": "2026-12-08T04:55:54.325Z",
+ "updatedAt": "2026-12-08T16:31:03.477Z",
  "jobs": [
+  {
+   "key": "gh:coinbase:8175471",
+   "company": "Coinbase",
+   "title": "Analytics Engineer Intern",
+   "url": "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471",
+   "locations": [
+    "Hybrid - New York, NY"
+   ],
+   "term": "Fall 2026",
+   "roleType": "internship",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1793372512000,
+   "source": "Coinbase careers (greenhouse)",
+   "fromAtsBoard": true,
+   "score": 30,
+   "matchedWords": [],
+   "firstSeen": 1796747462700
+  },
+  {
+   "key": "gh:coinbase:8175441",
+   "company": "Coinbase",
+   "title": "Machine Learning Engineer Intern",
+   "url": "https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441",
+   "locations": [
+    "Hybrid - San Francisco, CA"
+   ],
+   "term": "Fall 2026",
+   "roleType": "internship",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1793372265000,
+   "source": "Coinbase careers (greenhouse)",
+   "fromAtsBoard": true,
+   "score": 30,
+   "matchedWords": [],
+   "firstSeen": 1796747462700
+  },
+  {
+   "key": "gh:coinbase:8168315",
+   "company": "Coinbase",
+   "title": "Software Engineer Intern",
+   "url": "https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315",
+   "locations": [
+    "Hybrid - San Francisco, CA"
+   ],
+   "term": "Fall 2026",
+   "roleType": "internship",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1792471299000,
+   "source": "Coinbase careers (greenhouse)",
+   "fromAtsBoard": true,
+   "score": 30,
+   "matchedWords": [],
+   "firstSeen": 1796747462700
+  },
+  {
+   "key": "simplify:b7d95049-f152-4ff5-9088-f19f28bfa4f5",
+   "company": "Leidos",
+   "title": "Java Software Engineer",
+   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/San-Diego-CA/Java-Software-Engineer_R-00196797",
+   "locations": [
+    "San Diego, CA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1796734862000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 14,
+   "matchedWords": [
+    "java"
+   ],
+   "firstSeen": 1796747462700
+  },
+  {
+   "key": "simplify:b1159376-0ef1-49f2-8839-3f739344085a",
+   "company": "Medpace",
+   "title": "Software Development Co-op",
+   "url": "https://careers.medpace.com/jobs/14082?icims=1&lang=en-us",
+   "locations": [
+    "Cincinnati, OH"
+   ],
+   "term": "Summer 2027",
+   "roleType": "co-op",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1796742785000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1796747462700
+  },
+  {
+   "key": "simplify:151e40b2-9133-4372-aaaf-9abf682abc11",
+   "company": "Dell Technologies",
+   "title": "Software Engineer 1",
+   "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/297772",
+   "locations": [
+    "Hopkinton, MA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1796715398000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1796747462700
+  },
+  {
+   "key": "simplify:69ff8bb0-22cb-4a14-b056-894f207e582d",
+   "company": "Relativity Space",
+   "title": "Software Engineer 1 - Factory Platform",
+   "url": "https://boards.greenhouse.io/relativity/jobs/8949325002",
+   "locations": [
+    "Long Beach, CA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1796723668000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1796747462700
+  },
+  {
+   "key": "simplify:546b6462-6dbf-4660-9844-f0e047196d87",
+   "company": "ION Group",
+   "title": "Software Developer - 2027 Leadership Development Program",
+   "url": "https://jobs.lever.co/ion/3ce4e48e-ad33-4492-8109-25b34f34ee41/apply",
+   "locations": [
+    "Houston, TX"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1796724549000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1796747462700
+  },
   {
    "key": "simplify:5ede38ee-0027-448f-a3a6-c0b304f44731",
    "company": "Northmarq",
@@ -5637,160 +5791,6 @@
    "score": 0,
    "matchedWords": [],
    "firstSeen": 1795671095466
-  },
-  {
-   "key": "simplify:5d0adbaf-c34b-4c5b-bcb0-cab03a0c3297",
-   "company": "XPENG Motors",
-   "title": "Software Engineer New Grad - Computing Platform",
-   "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8962912002",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1795650161000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1795671095466
-  },
-  {
-   "key": "simplify:013f8721-91a6-47be-9dcb-e03f3ed37b9c",
-   "company": "Ayo Semiconductor",
-   "title": "Machine Learning Engineer",
-   "url": "https://jobs.ashbyhq.com/ayosemi/cc1d3968-2b15-4442-828c-7950077c3a8a/application?embed=true",
-   "locations": [
-    "Boston, MA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1795649407000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1795671095466
-  },
-  {
-   "key": "simplify:eb6c7eef-df83-46b0-a229-541b0fc0f578",
-   "company": "Visa",
-   "title": "Software Engineer - Agentic Developer",
-   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Denver-CO/Software-Engineer--Agentic-Developer_REF090196W",
-   "locations": [
-    "Denver, CO"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1795653207000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1795671095466
-  },
-  {
-   "key": "simplify:ce4b0306-3a42-44c1-8789-44f4d7ba9f45",
-   "company": "Scout AI",
-   "title": "AI Engineer New Grad - AI/ML and Agent Harnessing",
-   "url": "https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed/application?embed=true",
-   "locations": [
-    "Sunnyvale, CA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1795661857000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1795671095466
-  },
-  {
-   "key": "simplify:9c007171-49c7-45fe-ae89-8fbe69996d96",
-   "company": "Scout AI",
-   "title": "Software Engineer New Grad - Core Systems",
-   "url": "https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897/application?embed=true",
-   "locations": [
-    "Sunnyvale, CA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1795661853000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1795671095466
-  },
-  {
-   "key": "gh:coinbase:8415869",
-   "company": "Coinbase",
-   "title": "Security Engineer Intern",
-   "url": "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869",
-   "locations": [
-    "Hybrid - New York, NY"
-   ],
-   "term": "Fall 2026",
-   "roleType": "internship",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1795642999000,
-   "source": "Coinbase careers (greenhouse)",
-   "fromAtsBoard": true,
-   "score": 30,
-   "matchedWords": [],
-   "firstSeen": 1795650297442
-  },
-  {
-   "key": "simplify:7dd43831-e7c5-4a2c-8a46-8163de373bf1",
-   "company": "Staples",
-   "title": "Full Stack Software Engineer Intern",
-   "url": "https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77145",
-   "locations": [
-    "Austin, TX"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1795648868000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 14,
-   "matchedWords": [
-    "full stack"
-   ],
-   "firstSeen": 1795650297442
-  },
-  {
-   "key": "simplify:907ac2b0-1ba3-4cc3-bce0-e61334c9d123",
-   "company": "ManTech",
-   "title": "C++ Developer Intern",
-   "url": "https://mantech.avature.net/en_US/careers/JobDetail/67268",
-   "locations": [
-    "Lexington Park, MD"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1795649047000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1795650297442
   }
  ]
 }
