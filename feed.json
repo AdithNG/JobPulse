@@ -1,6 +1,82 @@
 {
- "updatedAt": "2026-12-09T02:05:28.962Z",
+ "updatedAt": "2026-12-09T14:50:09.156Z",
  "jobs": [
+  {
+   "key": "simplify:8383d2e6-d632-42ce-a63a-7b25c42295fd",
+   "company": "Samsung Research America",
+   "title": "Machine Learning Research Engineer Intern - AI Agent Security",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1796782029000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1796827808187
+  },
+  {
+   "key": "simplify:6099ee69-a694-434b-a04f-3f75e2330bf6",
+   "company": "NewsBreak",
+   "title": "Data Infra Engineer New Grad",
+   "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4735080006",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1796783953000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1796827808187
+  },
+  {
+   "key": "simplify:966cc1c0-ecc9-404e-8599-652f546489b8",
+   "company": "ByteDance",
+   "title": "Software Engineer Graduate - GPU Resource Efficiency",
+   "url": "https://jobs.bytedance.com/en/position/7717152533458979125/detail",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1796802663000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1796827808187
+  },
+  {
+   "key": "simplify:9e87bfc9-9f0d-47f9-9c0f-7f0b51313fb8",
+   "company": "BlackLine",
+   "title": "Associate AI Developer - FinOps Platform",
+   "url": "https://blackline.wd108.myworkdayjobs.com/BlackLineCareers/job/Pleasanton/FinOps-Engineer--Cost-Analytics---Platform_001579",
+   "locations": [
+    "Pleasanton, CA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1796819231000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1796827808187
+  },
   {
    "key": "gh:mercury:6284031004",
    "company": "Mercury",
@@ -5710,86 +5786,6 @@
    "stretch": true,
    "sponsorship": "unknown",
    "posted": 1795827066000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1795829803345
-  },
-  {
-   "key": "simplify:667e7720-4bff-494a-8eb7-6e2041fc3195",
-   "company": "NVIDIA",
-   "title": "Developer Technology Intern",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Intern--AI---Summer-2027_JR2030178",
-   "locations": [
-    "Santa Clara, CA",
-    "United States"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1795827066000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1795829803345
-  },
-  {
-   "key": "simplify:7d6f686a-2a53-4b3c-a6a4-4f72dbf4775e",
-   "company": "T-Mobile",
-   "title": "Software Engineer Intern",
-   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ380459",
-   "locations": [
-    "Frisco, TX",
-    "Bellevue, WA",
-    "Overland Park, KS"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1795826943000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1795829803345
-  },
-  {
-   "key": "simplify:f1261251-8510-4ae7-9b97-a5e245799187",
-   "company": "State Street",
-   "title": "Agentic AI Engineer Intern",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801277",
-   "locations": [
-    "Quincy, MA",
-    "Burlington, MA"
-   ],
-   "term": "Winter 2027",
-   "roleType": "internship",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1795826614000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1795829803345
-  },
-  {
-   "key": "simplify:d0993388-3885-4832-906b-e548b1224d09",
-   "company": "State Street",
-   "title": "Software Engineer Intern - Integration Services",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234",
-   "locations": [
-    "Quincy, MA"
-   ],
-   "term": "Winter 2027",
-   "roleType": "internship",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1795826607000,
    "source": "SimplifyJobs internships",
    "fromAtsBoard": false,
    "score": 0,
