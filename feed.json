@@ -1,6 +1,44 @@
 {
- "updatedAt": "2026-12-12T04:04:09.807Z",
+ "updatedAt": "2026-12-12T19:38:13.472Z",
  "jobs": [
+  {
+   "key": "simplify:f24645a1-ab9d-4fd5-8bbe-dd84d887feaa",
+   "company": "Oracle",
+   "title": "Platform Software Engineer Intern",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768",
+   "locations": [
+    "United States"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "internship",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797061901000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797104292604
+  },
+  {
+   "key": "simplify:59caea59-bda5-463f-87d3-5482d5221d4f",
+   "company": "Oracle",
+   "title": "Application Software Engineer New Grad Intern",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769",
+   "locations": [
+    "United States"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "internship",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797061902000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797104292604
+  },
   {
    "key": "simplify:906cc64b-3a32-451e-b081-5cded6da415b",
    "company": "T-Mobile",
@@ -5747,46 +5785,6 @@
    "stretch": false,
    "sponsorship": "unknown",
    "posted": 1796168189000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796227351286
-  },
-  {
-   "key": "simplify:4f1b9c06-0457-42ec-82c1-caff52aa8226",
-   "company": "Transamerica",
-   "title": "Software Engineer - AI Assisted Engineering",
-   "url": "https://transamerica.wd5.myworkdayjobs.com/US/job/Denver-Colorado/Software-Engineer---AI-Assisted-Engineering_R20063381",
-   "locations": [
-    "Philadelphia, PA",
-    "Denver, CO",
-    "Cedar Rapids, IA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796167810000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796227351286
-  },
-  {
-   "key": "simplify:8ff01746-c1e3-4a0d-9864-652fd913adc7",
-   "company": "Affirm",
-   "title": "Software Engineer 1 - Fullstack - Disputes Platform",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
-   "locations": [
-    "Remote in USA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796177259000,
    "source": "SimplifyJobs new-grad",
    "fromAtsBoard": false,
    "score": 0,
