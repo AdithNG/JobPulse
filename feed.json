@@ -1,6 +1,82 @@
 {
- "updatedAt": "2026-12-13T23:52:00.326Z",
+ "updatedAt": "2026-12-14T12:23:43.115Z",
  "jobs": [
+  {
+   "key": "simplify:8912f875-586b-4416-9d66-bf20d4607d35",
+   "company": "Invenergy",
+   "title": "Data Engineer Intern - Operations Engineering",
+   "url": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797234501000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797251022340
+  },
+  {
+   "key": "simplify:d1581ef1-7c94-4a8c-a443-9ed14d3b3953",
+   "company": "Persona AI",
+   "title": "Engineer 1 - Perception",
+   "url": "https://jobs.ashbyhq.com/persona.ai/7f823766-f874-4406-b2a4-86bb79d34bf6/application?embed=true",
+   "locations": [
+    "Houston, TX"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797206970000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797251022340
+  },
+  {
+   "key": "simplify:33ef5292-f99c-4a01-89fc-c928185a05dd",
+   "company": "Weekday AI",
+   "title": "Software Engineer - AI Expert",
+   "url": "https://apply.workable.com/weekday-1/j/06CE642BF0/apply",
+   "locations": [
+    "Remote in USA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797240782000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797251022340
+  },
+  {
+   "key": "simplify:8318eb90-b6e0-4e78-8461-996c51a336ea",
+   "company": "zaimler",
+   "title": "Software Engineer - Query Engine",
+   "url": "https://jobs.lever.co/zaimler/28868c70-2d24-4446-9d9f-fa89f0649b02/apply",
+   "locations": [
+    "San Mateo, CA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797242627000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797251022340
+  },
   {
    "key": "simplify:f24645a1-ab9d-4fd5-8bbe-dd84d887feaa",
    "company": "Oracle",
@@ -5709,82 +5785,6 @@
    "stretch": false,
    "sponsorship": "unknown",
    "posted": 1796169064000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796227351286
-  },
-  {
-   "key": "simplify:d062290a-e9c2-4f17-86d9-cb19e959476e",
-   "company": "PowerSchool Group",
-   "title": "Associate Software Engineer",
-   "url": "https://careers-powerschool.icims.com/jobs/53182/job?mobile=true&needsRedirect=false",
-   "locations": [
-    "Plano, TX"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796168882000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796227351286
-  },
-  {
-   "key": "simplify:d126c677-6bdb-4285-aaf3-901a7dec35e7",
-   "company": "FullStory",
-   "title": "Data Engineer",
-   "url": "https://jobs.ashbyhq.com/fullstory/90e5e445-c726-4a0a-95eb-6787ca809ce0/application?embed=true",
-   "locations": [
-    "Atlanta, GA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796168708000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796227351286
-  },
-  {
-   "key": "simplify:036c9a8a-3088-4aec-8309-89e16965cebc",
-   "company": "Rolls-Royce",
-   "title": "Test and Measurement Software Engineer",
-   "url": "https://rollsroyce.wd3.myworkdayjobs.com/professional/job/Indianapolis/Test-and-Measurement-Software-Engineer_JR6163350",
-   "locations": [
-    "Indianapolis, IN"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796168708000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796227351286
-  },
-  {
-   "key": "simplify:469edce5-b7e8-4d3c-87d9-cd86cb5977c2",
-   "company": "Scout AI",
-   "title": "Software Engineer New Grad - Agent Harnessing",
-   "url": "https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e/application?embed=true",
-   "locations": [
-    "Sunnyvale, CA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796168189000,
    "source": "SimplifyJobs new-grad",
    "fromAtsBoard": false,
    "score": 0,
