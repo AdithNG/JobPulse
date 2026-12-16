@@ -1,6 +1,25 @@
 {
- "updatedAt": "2026-12-16T04:47:21.643Z",
+ "updatedAt": "2026-12-16T15:40:52.785Z",
  "jobs": [
+  {
+   "key": "simplify:59ea5eff-97be-466a-b0d2-fa6b256c2c7c",
+   "company": "Fortinet",
+   "title": "Software Engineer",
+   "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23620",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797414481000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797435651809
+  },
   {
    "key": "simplify:9ea51fdb-7d74-4415-a43a-fec1a0118789",
    "company": "Tesla",
@@ -5766,25 +5785,6 @@
    "stretch": true,
    "sponsorship": "unknown",
    "posted": 1796427726000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796433399701
-  },
-  {
-   "key": "simplify:000a3aae-8aed-4224-9d84-d8e642e92b34",
-   "company": "Crane Co.",
-   "title": "Software Engineer Intern",
-   "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036",
-   "locations": [
-    "Lynnwood, WA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1796427211000,
    "source": "SimplifyJobs internships",
    "fromAtsBoard": false,
    "score": 0,
