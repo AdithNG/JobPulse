@@ -1,6 +1,82 @@
 {
- "updatedAt": "2026-12-17T20:33:37.781Z",
+ "updatedAt": "2026-12-17T23:53:32.393Z",
  "jobs": [
+  {
+   "key": "simplify:a8350902-0f34-40bd-9063-886ed9f35b6e",
+   "company": "SpaceX",
+   "title": "Software Engineer",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8980338002",
+   "locations": [
+    "Washington, DC"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797550021000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797551611440
+  },
+  {
+   "key": "simplify:980ed502-f363-42b2-8a4e-e89f41783125",
+   "company": "Tyson Foods",
+   "title": "Data Engineer 1",
+   "url": "https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Tyson-on-Thompson---Springdale-Arkansas/Data-Engineer-I_R0501358",
+   "locations": [
+    "Springdale, AR"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797549877000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797551611440
+  },
+  {
+   "key": "simplify:9a5152a7-91f4-40dc-be3b-c0a28414536f",
+   "company": "Northwestern Medicine",
+   "title": "Software Developer Associate",
+   "url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167761005",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797548761000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797551611440
+  },
+  {
+   "key": "simplify:ded1e354-2f79-4b61-8ca7-9b119715431d",
+   "company": "Northwestern Medicine",
+   "title": "Solutions Engineer Associate",
+   "url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167762919",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797548761000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797551611440
+  },
   {
    "key": "simplify:76fa624a-2b6a-498f-97a9-93961a5be77a",
    "company": "Sherwin-Williams",
@@ -5705,83 +5781,6 @@
    "stretch": false,
    "sponsorship": "unknown",
    "posted": 1796773174000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796781927733
-  },
-  {
-   "key": "simplify:ebfd24b8-23b2-49f1-9654-01f9424299af",
-   "company": "GRVTY",
-   "title": "Junior Software Engineer",
-   "url": "https://job-boards.greenhouse.io/grvty/jobs/4540894009",
-   "locations": [
-    "Sterling, VA",
-    "Denver, CO"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796772961000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796781927733
-  },
-  {
-   "key": "simplify:047a78e5-b88c-4c90-8614-dd43ab6e23f6",
-   "company": "Pathward",
-   "title": "Software Engineer 1",
-   "url": "https://job-boards.greenhouse.io/pathward/jobs/6275418004",
-   "locations": [
-    "Remote in USA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796773006000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796781927733
-  },
-  {
-   "key": "simplify:fdb16791-ae0f-431d-823c-b9b9d799e3f4",
-   "company": "Wolters Kluwer",
-   "title": "AI Software Engineer",
-   "url": "https://wk.wd3.myworkdayjobs.com/en-US/External/job/USA---Babylon-NY/AI-Software-Engineer_R0060906",
-   "locations": [
-    "Babylon, NY"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796772601000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796781927733
-  },
-  {
-   "key": "simplify:b3306615-0079-4c58-9488-9dee109b234b",
-   "company": "CTG",
-   "title": "Junior Software Developer",
-   "url": "https://careers.ctg.com/jobs/20643?icims=1&lang=en-us",
-   "locations": [
-    "Dallas, TX"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796772601000,
    "source": "SimplifyJobs new-grad",
    "fromAtsBoard": false,
    "score": 0,
