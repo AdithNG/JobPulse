@@ -1,6 +1,177 @@
 {
- "updatedAt": "2026-12-17T09:36:04.700Z",
+ "updatedAt": "2026-12-17T16:04:05.854Z",
  "jobs": [
+  {
+   "key": "simplify:be6d6df3-6aff-4361-abb0-d7524155295d",
+   "company": "GreenLancer",
+   "title": "Software Engineer Intern - Summer 2027 Internship",
+   "url": "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc",
+   "locations": [
+    "Detroit, MI"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797503078000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797523444950
+  },
+  {
+   "key": "simplify:cd9d19c7-f330-48bf-9f7d-7595a948d952",
+   "company": "NationsBenefits",
+   "title": "Data Engineer 1",
+   "url": "https://nationsbenefits.breezy.hr/p/d667fdca1c59/apply",
+   "locations": [
+    "Plantation, FL"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797503290000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797523444950
+  },
+  {
+   "key": "simplify:41beb771-edf9-41fe-8db8-8fc8a46a58a6",
+   "company": "WhiteMatter",
+   "title": "AI Field Developer",
+   "url": "https://ats.rippling.com/quilr-inc/jobs/86a88386-f1a3-4179-b408-08a9bf6148ae",
+   "locations": [
+    "Remote in USA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797502715000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797523444950
+  },
+  {
+   "key": "simplify:1922449e-efc0-42cd-83fd-e1adfaae6a14",
+   "company": "Gournay Consulting",
+   "title": "Systems Engineer 1",
+   "url": "https://ats.rippling.com/gournay-consulting/jobs/1e56ca8d-f574-445f-96c6-a318c30c1cfc",
+   "locations": [
+    "New Hope, PA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797502199000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797523444950
+  },
+  {
+   "key": "simplify:969a6a47-97c6-4dbe-abf9-34febbd03ced",
+   "company": "K2 Space",
+   "title": "Ground Software Engineer",
+   "url": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5470597008",
+   "locations": [
+    "Torrance, CA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797502513000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797523444950
+  },
+  {
+   "key": "simplify:ce803892-6b1b-4656-8557-dade988f25b2",
+   "company": "Western & Southern Financial Group",
+   "title": "Software Developer 1",
+   "url": "https://careers-westernsouthern.icims.com/jobs/25098/job?mobile=true&needsRedirect=false",
+   "locations": [
+    "Cincinnati, OH"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797504132000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797523444950
+  },
+  {
+   "key": "simplify:db4b8fb7-217a-4f0e-99f9-bbad029d2ecf",
+   "company": "Cyngyn",
+   "title": "Software Engineer - Multiple Teams",
+   "url": "https://ats.rippling.com/cyngn/jobs/97edf572-a9ef-4ea6-a643-ee7b30226b6a",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797506745000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797523444950
+  },
+  {
+   "key": "simplify:5cce29f9-16d8-4287-bafc-1ae5e1cdd5ed",
+   "company": "Steelhead Technologies",
+   "title": "Software Engineer",
+   "url": "https://ats.rippling.com/steelhead-technologies-inc/jobs/c21fa91c-1028-4442-9319-617d84ef64ed",
+   "locations": [
+    "Calumet, MI"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797506731000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797523444950
+  },
+  {
+   "key": "simplify:d967f19b-0706-4b8f-9399-4cd99dbb163b",
+   "company": "TikTok",
+   "title": "Research Engineer Graduate - Privacy Innovation Lab",
+   "url": "https://lifeattiktok.com/search/7720069798315804933",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797505742000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797523444950
+  },
   {
    "key": "simplify:a8455548-e33d-410b-833c-6e89b502bf91",
    "company": "NetApp",
@@ -5618,180 +5789,6 @@
    "matchedWords": [
     "full stack"
    ],
-   "firstSeen": 1796705752849
-  },
-  {
-   "key": "simplify:7ce665b0-c735-431b-934f-3eea56cb22cd",
-   "company": "Nebo",
-   "title": "Entry-Level Full Stack Engineering",
-   "url": "https://neboagency.applytojob.com/apply/oQXkB2Hsrw/EntryLevel-Full-Stack-Engineering-or-Externship",
-   "locations": [
-    "Atlanta, GA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796686743000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 14,
-   "matchedWords": [
-    "full stack"
-   ],
-   "firstSeen": 1796705752849
-  },
-  {
-   "key": "simplify:4725bf3c-2047-4c15-9136-1f116c2a7060",
-   "company": "OCLC",
-   "title": "Security Engineer Intern",
-   "url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992",
-   "locations": [
-    "Dublin, OH"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1796686034000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796705752849
-  },
-  {
-   "key": "simplify:41594944-0d03-4204-81e9-049d182d2825",
-   "company": "Milliman",
-   "title": "AI Product Engineer Intern - CMH Health",
-   "url": "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=dc55a112-5c5a-45ca-aad6-945833ab4143",
-   "locations": [
-    "Remote in USA"
-   ],
-   "term": "Spring 2027",
-   "roleType": "internship",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796685540000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796705752849
-  },
-  {
-   "key": "simplify:5fc816b7-d437-4439-b4a8-5994740d3a6d",
-   "company": "Smartsheet",
-   "title": "Software Engineering Intern - Subscriptions Team",
-   "url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8457811",
-   "locations": [
-    "Bellevue, WA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1796684859000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796705752849
-  },
-  {
-   "key": "simplify:fae94d30-b7ab-4cfa-8d3d-c4bf40d0ad55",
-   "company": "Intuitive Surgical",
-   "title": "Computer Vision Engineer Intern",
-   "url": "https://jobs.smartrecruiters.com/Intuitive/744000165830379",
-   "locations": [
-    "Sunnyvale, CA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1796684713000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796705752849
-  },
-  {
-   "key": "simplify:327ef407-1cb2-4fbb-a587-71620d7f4924",
-   "company": "Parspec",
-   "title": "Application Engineer Intern",
-   "url": "https://jobs.ashbyhq.com/parspec/afbe4cdd-4b98-43c0-a636-c286ae8f2244/application?embed=true",
-   "locations": [
-    "San Mateo, CA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1796687461000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796705752849
-  },
-  {
-   "key": "simplify:ba74c644-11a0-4ad4-8c21-43724acf6fdc",
-   "company": "University of Phoenix",
-   "title": "Application Engineer Intern",
-   "url": "https://uop.avature.net/careers/JobDetail/26100",
-   "locations": [
-    "Remote in USA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1796686973000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796705752849
-  },
-  {
-   "key": "simplify:69b6db54-d859-42cf-a7c4-4b4c481a2b2a",
-   "company": "Ally Financial",
-   "title": "Technology Intern - Software Engineering",
-   "url": "https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501",
-   "locations": [
-    "Detroit, MI",
-    "Charlotte, NC"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1796686489000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796705752849
-  },
-  {
-   "key": "simplify:008acc1e-c173-43c1-aadf-6d555d905d25",
-   "company": "Pinterest",
-   "title": "Software Engineer Intern",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
-   "locations": [
-    "Remote in USA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1796686381000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
    "firstSeen": 1796705752849
   }
  ]
