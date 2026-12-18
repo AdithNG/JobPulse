@@ -1,6 +1,220 @@
 {
- "updatedAt": "2026-12-17T23:53:32.393Z",
+ "updatedAt": "2026-12-18T05:01:20.765Z",
  "jobs": [
+  {
+   "key": "simplify:bd56bba8-0e52-4875-842d-95672f25f4b6",
+   "company": "Tesla",
+   "title": "Software Engineer Intern - Module Infrastructure, Terafab",
+   "url": "https://www.tesla.com/careers/search/job/293401",
+   "locations": [
+    "Austin, TX"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797561575000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 17,
+   "matchedWords": [
+    "infrastructure"
+   ],
+   "firstSeen": 1797570079971
+  },
+  {
+   "key": "simplify:9529a7dc-c90c-43ba-b059-32271cfbd095",
+   "company": "Schonfeld",
+   "title": "Software Engineer Intern",
+   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498389",
+   "locations": [
+    "Greenwich, CT"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797551311000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797570079971
+  },
+  {
+   "key": "simplify:d06ed8ee-1dcb-4cf2-bdce-6525454cddc4",
+   "company": "SPS Commerce",
+   "title": "Software Engineer Intern",
+   "url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621",
+   "locations": [
+    "Minneapolis, MN"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797552394000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797570079971
+  },
+  {
+   "key": "simplify:6ed3c38b-bd29-4731-a694-c33a7d299610",
+   "company": "Tesla",
+   "title": "Software Engineer Intern - Cell Data Engineering",
+   "url": "https://www.tesla.com/careers/search/job/293227",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797561566000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797570079971
+  },
+  {
+   "key": "simplify:ccdddf21-e63b-47b2-9b27-10fffabb6a4d",
+   "company": "Lux Aeterna",
+   "title": "Software Engineer Intern - Ground & Operations",
+   "url": "https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations",
+   "locations": [
+    "Denver, CO"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797563384000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797570079971
+  },
+  {
+   "key": "simplify:89974596-3f08-4697-b7f7-a4e707a77aad",
+   "company": "Goaly",
+   "title": "AI Infra Engineer New Grad",
+   "url": "https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265/application?embed=true",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797551684000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797570079971
+  },
+  {
+   "key": "simplify:689ad122-ae50-4900-b5d1-2256e25eb65a",
+   "company": "Amentum",
+   "title": "Software Engineer 1",
+   "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178796-1",
+   "locations": [
+    "Hanover, MD"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797551642000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797570079971
+  },
+  {
+   "key": "simplify:921fef39-a66c-4962-8788-205f5e2316fa",
+   "company": "Empower",
+   "title": "Associate Software Engineer",
+   "url": "https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Assoc-Engineer-Software_R0064121-1",
+   "locations": [
+    "Remote in USA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797551113000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797570079971
+  },
+  {
+   "key": "simplify:c1f06b6d-f87f-44c1-acaf-b2805bccbbcc",
+   "company": "USAA",
+   "title": "Full-Stack Software Engineer",
+   "url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Entry-Level-Full-Stack-Software-Engineer_R0121830",
+   "locations": [
+    "Plano, TX",
+    "San Antonio, TX"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797550945000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797570079971
+  },
+  {
+   "key": "simplify:6bffde57-eadd-479a-a932-d6e0d43430e1",
+   "company": "Wawa",
+   "title": "Associate Data Engineer",
+   "url": "https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Associate-Data-Engineer_JR123072",
+   "locations": [
+    "United States"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797550921000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797570079971
+  },
+  {
+   "key": "simplify:9548272f-11ce-4e09-908a-bad97f0ca3ff",
+   "company": "NVIDIA",
+   "title": "Developer Technology Engineer New Grad - AI",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1",
+   "locations": [
+    "Salt Lake City, UT",
+    "Austin, TX",
+    "Redmond, WA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797561191000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797570079971
+  },
   {
    "key": "simplify:a8350902-0f34-40bd-9063-886ed9f35b6e",
    "company": "SpaceX",
@@ -5569,218 +5783,6 @@
    "stretch": false,
    "sponsorship": "unknown",
    "posted": 1796751292000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796781927733
-  },
-  {
-   "key": "simplify:4545316d-c4da-4630-863b-999b376cf6dd",
-   "company": "T-Mobile",
-   "title": "Associate Software Engineer",
-   "url": "https://tmobile.wd1.myworkdayjobs.com/contractorconversion/job/Bellevue-Washington/Associate-Engineer--Software_REQ383432",
-   "locations": [
-    "Frisco, TX",
-    "Bellevue, WA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796771753000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796781927733
-  },
-  {
-   "key": "simplify:c155346a-4780-446f-a1bc-c204beac9127",
-   "company": "Little Caesars Enterprises",
-   "title": "Applied AI Engineer 1",
-   "url": "https://ilitch.wd5.myworkdayjobs.com/lc/job/Detroit-MI/Applied-AI-Engineer-I_R9639",
-   "locations": [
-    "Detroit, MI"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796771745000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796781927733
-  },
-  {
-   "key": "simplify:1c2c0fd1-4c1b-4a1b-a756-0b7d56e7aea3",
-   "company": "Peraton",
-   "title": "Software Engineer Associate",
-   "url": "https://careers-peraton.icims.com/jobs/182597/job?mobile=true&needsRedirect=false",
-   "locations": [
-    "Herndon, VA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796771552000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796781927733
-  },
-  {
-   "key": "simplify:f7d4b545-61c3-41d5-85a3-2bdf22a7a34e",
-   "company": "Booz Allen",
-   "title": "Systems Engineer",
-   "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--Systems-Engineer_R0252176",
-   "locations": [
-    "Honolulu, HI",
-    "Annapolis Junction, MD",
-    "Colorado Springs, CO"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796771338000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796781927733
-  },
-  {
-   "key": "simplify:fc607c0a-9a8e-4911-a4e1-19dc064a941d",
-   "company": "Persona AI",
-   "title": "Engineer 1 - Manipulation",
-   "url": "https://jobs.ashbyhq.com/persona.ai/5b0476bd-1dbc-4280-8d1d-e991111ccaaa/application?embed=true",
-   "locations": [
-    "Houston, TX"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796773900000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796781927733
-  },
-  {
-   "key": "simplify:f2dcde30-88a0-4b83-85ce-8b075f4173e4",
-   "company": "Persona AI",
-   "title": "Engineer 1 - Autonomy",
-   "url": "https://jobs.ashbyhq.com/persona.ai/ee745d62-994c-4e13-9428-6a6b151f1dd7/application?embed=true",
-   "locations": [
-    "Houston, TX"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796773905000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796781927733
-  },
-  {
-   "key": "simplify:aff69610-092d-4ad6-aa75-9b391ec3c993",
-   "company": "Persona AI",
-   "title": "Engineer 1 - Locomotion",
-   "url": "https://jobs.ashbyhq.com/persona.ai/ee6a2445-6a20-49c5-bf26-15395707fc72/application?embed=true",
-   "locations": [
-    "Houston, TX"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796773899000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796781927733
-  },
-  {
-   "key": "simplify:5669685c-45ca-4d8b-acd7-65645313f361",
-   "company": "Persona AI",
-   "title": "Machine Learning Engineer 1",
-   "url": "https://jobs.ashbyhq.com/persona.ai/1835440e-bd08-4c06-a0f5-4865017c7376/application?embed=true",
-   "locations": [
-    "Houston, TX"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796773903000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796781927733
-  },
-  {
-   "key": "simplify:8f89fca2-e4fd-4969-865c-afc23520a70e",
-   "company": "FanDuel",
-   "title": "Software Engineer",
-   "url": "https://boards.greenhouse.io/embed/job_app?token=8430228",
-   "locations": [
-    "Atlanta, GA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796773862000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796781927733
-  },
-  {
-   "key": "simplify:521b70de-f0b7-4451-8d44-989194f84f44",
-   "company": "Persona AI",
-   "title": "Engineer 1, Simulation - Simulation",
-   "url": "https://jobs.ashbyhq.com/persona.ai/124e0004-b2a9-47f0-9811-bbfe56b79f0e/application?embed=true",
-   "locations": [
-    "Houston, TX"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796773901000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796781927733
-  },
-  {
-   "key": "simplify:2abda3ba-d975-4ab7-b00b-52453dcea21d",
-   "company": "Northrop Grumman",
-   "title": "Associate Software Systems Engineer / Software Systems Engineer",
-   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Alabama-Huntsville/XMLNAME-2027-Associate-Software-Systems-Engineer---Software-Systems-Engineer---Huntsville-AL_R10263338",
-   "locations": [
-    "Huntsville, AL"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796773174000,
    "source": "SimplifyJobs new-grad",
    "fromAtsBoard": false,
    "score": 0,
