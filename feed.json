@@ -1,6 +1,139 @@
 {
- "updatedAt": "2026-12-18T05:01:20.765Z",
+ "updatedAt": "2026-12-18T11:12:04.674Z",
  "jobs": [
+  {
+   "key": "simplify:05bd5365-2569-4690-997d-fb4dbed11218",
+   "company": "Corsair",
+   "title": "Software Engineer Intern: Web Platform",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067",
+   "locations": [
+    "Milpitas, CA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797588980000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797592323755
+  },
+  {
+   "key": "simplify:1959e6c8-365c-409a-9262-0893c1fb0f49",
+   "company": "Corsair",
+   "title": "Software Engineer Intern",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069",
+   "locations": [
+    "Milpitas, CA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797588966000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797592323755
+  },
+  {
+   "key": "simplify:e1362021-90d4-482b-bf69-5e4114b5f1f5",
+   "company": "Corsair",
+   "title": "Software Engineering: Ecommerce Platform Intern",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065",
+   "locations": [
+    "Milpitas, CA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797588919000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797592323755
+  },
+  {
+   "key": "simplify:81e5aff1-fee6-4713-a22b-29dfb879bd42",
+   "company": "Corsair",
+   "title": "Junior Front-End Developer Intern",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042",
+   "locations": [
+    "Milpitas, CA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797588964000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797592323755
+  },
+  {
+   "key": "simplify:1c0b3a83-e4a4-411d-b934-aa145c6d33c9",
+   "company": "Veolia",
+   "title": "Manufacturing Software Engineer Intern",
+   "url": "https://jobs.smartrecruiters.com/Veolia/744000167701749",
+   "locations": [
+    "Boulder, CO"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797591242000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797592323755
+  },
+  {
+   "key": "simplify:bb55aa15-90d7-497a-83d8-fddc9ff59c54",
+   "company": "Infleqtion",
+   "title": "Quantum Software Engineer - Compiler & Control Systems",
+   "url": "https://apply.workable.com/infleqtion/j/DA0D4B3975/apply",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797590533000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797592323755
+  },
+  {
+   "key": "simplify:cf7aed1a-b2ca-4cc5-9d23-d6747ed65eaf",
+   "company": "SAIC",
+   "title": "Software Engineer",
+   "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620073",
+   "locations": [
+    "Chantilly, VA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797590345000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797592323755
+  },
   {
    "key": "simplify:bd56bba8-0e52-4875-842d-95672f25f4b6",
    "company": "Tesla",
@@ -5649,141 +5782,6 @@
    "sponsorship": "unknown",
    "posted": 1796773530000,
    "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796781927733
-  },
-  {
-   "key": "simplify:fdfdd0e9-5dd3-4fd0-bbdf-5d31d4438d18",
-   "company": "Smartsheet",
-   "title": "Software Engineering Intern - Knowledge Graph Team",
-   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329",
-   "locations": [
-    "Bellevue, WA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1796773381000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796781927733
-  },
-  {
-   "key": "simplify:2949444c-eaf0-4b96-acf7-3ebb615fe164",
-   "company": "Uhaul",
-   "title": "Software Development Intern",
-   "url": "https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Phoenix-Arizona/Software-Development-Spring-Internship_R261023",
-   "locations": [
-    "Phoenix, AZ"
-   ],
-   "term": "Spring 2027",
-   "roleType": "internship",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796773182000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796781927733
-  },
-  {
-   "key": "simplify:d14b5b14-0f14-471d-a7f2-84f89afe4ccd",
-   "company": "GEICO",
-   "title": "TDP Software and AI Intern",
-   "url": "https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024",
-   "locations": [
-    "Palo Alto, CA",
-    "Bethesda, MD"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1796774822000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796781927733
-  },
-  {
-   "key": "simplify:b71331ac-4c71-40e0-937d-5f6f23d358c1",
-   "company": "Iowa State University",
-   "title": "Software Developer 1",
-   "url": "https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20304",
-   "locations": [
-    "Ames, IA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796745829000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796781927733
-  },
-  {
-   "key": "simplify:1f5d85a5-73a4-4681-a032-d86420cf4482",
-   "company": "Finastra",
-   "title": "Associate AI Engineer",
-   "url": "https://finastra.wd3.myworkdayjobs.com/FINC/job/Atlanta/Associate-AI-Engineer_REQ1226_0038595",
-   "locations": [
-    "Atlanta, GA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796745798000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796781927733
-  },
-  {
-   "key": "simplify:3ed8f7f6-65d3-4b64-bc65-8563f8e61060",
-   "company": "Nike",
-   "title": "Software Engineer 1",
-   "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97294",
-   "locations": [
-    "Beaverton, OR"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796745670000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796781927733
-  },
-  {
-   "key": "simplify:44d70b0a-7b5a-4640-94eb-d96e7d3a7769",
-   "company": "Thorlabs",
-   "title": "Analytics Engineer 1",
-   "url": "https://apply.workable.com/thorlabs/j/40BC2A67B2/apply",
-   "locations": [
-    "Lafayette, CO",
-    "Newton, NJ"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796751292000,
-   "source": "SimplifyJobs new-grad",
    "fromAtsBoard": false,
    "score": 0,
    "matchedWords": [],
