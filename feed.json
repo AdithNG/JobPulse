@@ -1,6 +1,158 @@
 {
- "updatedAt": "2026-12-19T00:17:45.864Z",
+ "updatedAt": "2026-12-19T05:29:34.814Z",
  "jobs": [
+  {
+   "key": "simplify:d91f917d-b78e-4f11-bcaf-7a10532a3a17",
+   "company": "Rubrik",
+   "title": "Software Engineer Intern - Summer 2027",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797639146000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797658174118
+  },
+  {
+   "key": "simplify:ec1d2ef9-2e6d-48d7-a98c-27e3533c16f3",
+   "company": "Forward Networks",
+   "title": "UI Engineer Intern",
+   "url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797638586000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797658174118
+  },
+  {
+   "key": "simplify:bd7ada29-f71e-424e-8370-4d26909b6805",
+   "company": "Proofpoint",
+   "title": "Software Engineer Intern",
+   "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1",
+   "locations": [
+    "Sunnyvale, CA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797638418000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797658174118
+  },
+  {
+   "key": "simplify:6d445ea5-0a02-4b52-b2d3-23d835b3c077",
+   "company": "Nintendo",
+   "title": "Associate Engineer",
+   "url": "https://careers.nintendo.com/?gh_jid=4557423009",
+   "locations": [
+    "Redmond, WA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797638958000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797658174118
+  },
+  {
+   "key": "simplify:cb30cc9c-3523-4b53-a4d8-c04b5d929d76",
+   "company": "The Home Depot",
+   "title": "Data Engineer 2",
+   "url": "https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/PENNANT-PARK-ATLANTA---9141/Data-Engineer-II_Req201437",
+   "locations": [
+    "Atlanta, GA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797638625000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797658174118
+  },
+  {
+   "key": "simplify:b74f0561-6a39-40e7-b1a2-39ed9b276808",
+   "company": "Amentum",
+   "title": "Entry Level Software Engineer",
+   "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0178908",
+   "locations": [
+    "Dahlgren, VA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797638586000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797658174118
+  },
+  {
+   "key": "simplify:d3724099-f566-449c-b3a1-6c9c2e3fadf3",
+   "company": "GM Financial",
+   "title": "Software Development Engineer 1 - Multiple Teams",
+   "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261498",
+   "locations": [
+    "Irving, TX"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797638463000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797658174118
+  },
+  {
+   "key": "simplify:fb4266cc-3f6c-4d65-a1fd-a99a883ad9a1",
+   "company": "Apple",
+   "title": "Systems Software Engineer",
+   "url": "https://jobs.apple.com/en-us/details/200700499",
+   "locations": [
+    "San Diego, CA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797645964000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797658174118
+  },
   {
    "key": "simplify:05e075e7-e84c-49bb-8e54-71628fe366b4",
    "company": "Cisco",
@@ -5629,160 +5781,6 @@
    "stretch": true,
    "sponsorship": "unknown",
    "posted": 1796830774000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796880145656
-  },
-  {
-   "key": "simplify:357a8995-a39b-432c-8928-9a27d752fd0f",
-   "company": "QTS",
-   "title": "Software Product Development Intern",
-   "url": "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Product-Development-Team_R2026-2684",
-   "locations": [
-    "Ashburn, VA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1796830756000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796880145656
-  },
-  {
-   "key": "simplify:f6d3db40-4cc1-4bf9-b809-a3cc4fa9660b",
-   "company": "Persona AI",
-   "title": "Data Collection Engineer Intern",
-   "url": "https://jobs.ashbyhq.com/persona.ai/bc92ddf0-dbdf-4a4f-af0b-6f321005eff5/application?embed=true",
-   "locations": [
-    "Houston, TX"
-   ],
-   "term": "Spring 2027",
-   "roleType": "internship",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796832053000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796880145656
-  },
-  {
-   "key": "simplify:d7921e2b-0c8a-4d12-8423-ca53451054b6",
-   "company": "Persona AI",
-   "title": "Reinforcement Learning Engineer Intern",
-   "url": "https://jobs.ashbyhq.com/persona.ai/2a136483-0d0c-4de3-a433-d4878b75dfcb/application?embed=true",
-   "locations": [
-    "Houston, TX",
-    "Pensacola, FL"
-   ],
-   "term": "Spring 2027",
-   "roleType": "internship",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796832017000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796880145656
-  },
-  {
-   "key": "simplify:c4a06386-3bb3-43fb-9952-3b64ef117cc6",
-   "company": "Persona AI",
-   "title": "Perception Engineer Intern",
-   "url": "https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38/application?embed=true",
-   "locations": [
-    "Houston, TX",
-    "Pensacola, FL"
-   ],
-   "term": "Spring 2027",
-   "roleType": "internship",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796832050000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796880145656
-  },
-  {
-   "key": "simplify:5774c34f-d7bb-4224-ad92-641e5da1f0e6",
-   "company": "Booz Allen",
-   "title": "Software Developer Intern",
-   "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033",
-   "locations": [
-    "McLean, VA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1796858869000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796880145656
-  },
-  {
-   "key": "simplify:426f9a46-d256-4191-8177-df868ad5f0eb",
-   "company": "Goaly",
-   "title": "Applied AI Engineer Intern",
-   "url": "https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application?embed=true",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1796858103000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796880145656
-  },
-  {
-   "key": "simplify:cdbf022a-351c-415b-9363-c101fb564977",
-   "company": "Roche",
-   "title": "RDS Sequencing Network Intern - Sequencing Software Chapter",
-   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---RDS-Sequencing-Network---Sequencing-Software-Chapter_202611-129253",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1796857991000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796880145656
-  },
-  {
-   "key": "simplify:e26673c4-161d-4226-8173-3170f696c9e9",
-   "company": "Motorola Solutions",
-   "title": "Edge AI Engineer Intern",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568",
-   "locations": [
-    "Plantation, FL"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1796860287000,
    "source": "SimplifyJobs internships",
    "fromAtsBoard": false,
    "score": 0,
