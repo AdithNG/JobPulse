@@ -1,6 +1,82 @@
 {
- "updatedAt": "2026-12-19T10:57:54.042Z",
+ "updatedAt": "2026-12-19T15:48:31.062Z",
  "jobs": [
+  {
+   "key": "simplify:fb7e00be-c06e-4da5-ac90-cfa59bc145fa",
+   "company": "Invesco",
+   "title": "Early Career Engineering Intern",
+   "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341-1",
+   "locations": [
+    "Atlanta, GA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797691296000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797695310175
+  },
+  {
+   "key": "simplify:caac545c-66f9-49ee-812a-fd09427bf227",
+   "company": "Invesco",
+   "title": "Early Career Intern - Engineering",
+   "url": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341",
+   "locations": [
+    "Atlanta, GA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797691295000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797695310175
+  },
+  {
+   "key": "simplify:c9493f89-1c40-4684-9275-70da7b4765a6",
+   "company": "STR",
+   "title": "Software Engineer",
+   "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4727235006",
+   "locations": [
+    "Woburn, MA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797676223000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797695310175
+  },
+  {
+   "key": "simplify:d47aed2b-a792-486b-be48-a1105a9843bd",
+   "company": "General Dynamics Information Technology",
+   "title": "AI Engineer Associate",
+   "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1",
+   "locations": [
+    "Falls Church, VA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797678368000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797695310175
+  },
   {
    "key": "simplify:a01b6daa-fc16-4e66-891f-ca5ed57862c4",
    "company": "Tesla",
@@ -5704,88 +5780,6 @@
    "score": 0,
    "matchedWords": [],
    "firstSeen": 1796937278769
-  },
-  {
-   "key": "simplify:a8bf103a-59db-46dd-90f4-bc7bbc2686d2",
-   "company": "Walmart",
-   "title": "Corporate Intern: APD Automation Engineer",
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Summer-2027-Corporate-Intern--APD-Automation-Engineer---Masters_R-2728213",
-   "locations": [
-    "Bentonville, AR"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1796918915000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796937278769
-  },
-  {
-   "key": "simplify:c4157ca6-6683-4211-a89c-4017ce63e8bf",
-   "company": "Universal Health Services",
-   "title": "Software Engineer Intern",
-   "url": "https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us",
-   "locations": [
-    "King of Prussia, PA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1796918770000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796937278769
-  },
-  {
-   "key": "simplify:edb6c91f-a9bd-4c37-845b-ee36e97b561f",
-   "company": "Amazon",
-   "title": "Forward Deployed Engineer - AWS SDE Early Career",
-   "url": "https://amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027",
-   "locations": [
-    "Boston, MA",
-    "Seattle, WA",
-    "East Palo Alto, CA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796858716000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 19,
-   "matchedWords": [
-    "aws"
-   ],
-   "firstSeen": 1796880145656
-  },
-  {
-   "key": "simplify:679bb19c-d817-44c1-9e31-2279a3b98fff",
-   "company": "Forward Networks",
-   "title": "Software Engineer Intern - Java - Apps Team",
-   "url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1796859362000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 14,
-   "matchedWords": [
-    "java"
-   ],
-   "firstSeen": 1796880145656
   }
  ]
 }
