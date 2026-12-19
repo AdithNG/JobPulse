@@ -1,6 +1,25 @@
 {
- "updatedAt": "2026-12-19T05:29:34.814Z",
+ "updatedAt": "2026-12-19T10:57:54.042Z",
  "jobs": [
+  {
+   "key": "simplify:a01b6daa-fc16-4e66-891f-ca5ed57862c4",
+   "company": "Tesla",
+   "title": "Data Engineer Intern - Fleet Data, Self-Driving",
+   "url": "https://www.tesla.com/careers/search/job/293527",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797675353000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797677873148
+  },
   {
    "key": "simplify:d91f917d-b78e-4f11-bcaf-7a10532a3a17",
    "company": "Rubrik",
@@ -5766,25 +5785,6 @@
    "matchedWords": [
     "java"
    ],
-   "firstSeen": 1796880145656
-  },
-  {
-   "key": "simplify:e4adab82-583a-4d06-b95c-2358c7a9de2f",
-   "company": "Booz Allen",
-   "title": "Systems Engineer Intern",
-   "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0254672",
-   "locations": [
-    "Fort Walton Beach, FL"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1796830774000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
    "firstSeen": 1796880145656
   }
  ]
