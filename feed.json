@@ -1,6 +1,25 @@
 {
- "updatedAt": "2026-12-20T13:11:47.557Z",
+ "updatedAt": "2026-12-20T17:48:52.387Z",
  "jobs": [
+  {
+   "key": "simplify:385fd0f8-e3ce-4283-a3d2-9aacbd7c6ef9",
+   "company": "Oracle",
+   "title": "Oracle NetSuite Cash & Treasury - Application Software Engineer 2",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354594",
+   "locations": [
+    "Nashville, TN"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797782234000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797788930950
+  },
   {
    "key": "simplify:fb7e00be-c06e-4da5-ac90-cfa59bc145fa",
    "company": "Invesco",
@@ -5761,25 +5780,6 @@
    "score": 0,
    "matchedWords": [],
    "firstSeen": 1796986639708
-  },
-  {
-   "key": "simplify:aafa0877-37da-4e61-aae8-7c27a11f8f83",
-   "company": "Johnson Controls",
-   "title": "Software Engineer Intern",
-   "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Glendale-Wisconsin-United-States-of-America/Software-Engineering-Intern_WD30287196",
-   "locations": [
-    "Glendale, WI"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1796918254000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796937278769
   }
  ]
 }
