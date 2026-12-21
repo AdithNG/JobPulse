@@ -1,6 +1,46 @@
 {
- "updatedAt": "2026-12-21T05:43:35.349Z",
+ "updatedAt": "2026-12-21T13:36:19.091Z",
  "jobs": [
+  {
+   "key": "simplify:5c436905-eef2-422f-b464-40076e102e17",
+   "company": "ManTech",
+   "title": "Computer Network Operations Developer Intern",
+   "url": "https://mantech.avature.net/en_US/careers/JobDetail/66031",
+   "locations": [
+    "Aurora, CO",
+    "San Antonio, TX",
+    "Hanover, MD"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797846687000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797860177764
+  },
+  {
+   "key": "simplify:543b0d2b-5053-41c6-b370-5165047f095c",
+   "company": "Weekday AI",
+   "title": "Associate Forward Deployed Engineer",
+   "url": "https://apply.workable.com/weekday-1/j/F7299B70B0/apply",
+   "locations": [
+    "Remote in USA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797841981000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797860177764
+  },
   {
    "key": "simplify:1ebf7262-59a4-436a-b566-852705123aaa",
    "company": "AbbVie",
@@ -5736,45 +5776,6 @@
    "stretch": false,
    "sponsorship": "unknown",
    "posted": 1796945771000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796986639708
-  },
-  {
-   "key": "simplify:743f4111-bf0c-4b97-bf1a-7ebd2e8fcc07",
-   "company": "Gauntlet Networks",
-   "title": "Quant Developer – Early Career",
-   "url": "https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344/apply",
-   "locations": [
-    "Remote in USA",
-    "United States"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796945583000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796986639708
-  },
-  {
-   "key": "simplify:d2f92f7f-1bdf-4b3d-ae01-3875a040704d",
-   "company": "Apple",
-   "title": "AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software",
-   "url": "https://jobs.apple.com/en-us/details/200698930",
-   "locations": [
-    "Sunnyvale, CA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796947388000,
    "source": "SimplifyJobs new-grad",
    "fromAtsBoard": false,
    "score": 0,
