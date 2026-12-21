@@ -1,6 +1,25 @@
 {
- "updatedAt": "2026-12-20T20:51:47.961Z",
+ "updatedAt": "2026-12-21T00:09:32.856Z",
  "jobs": [
+  {
+   "key": "simplify:1ebf7262-59a4-436a-b566-852705123aaa",
+   "company": "AbbVie",
+   "title": "Business Technology Solutions Intern - Data & Software Engineering, Undergraduate",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017553036",
+   "locations": [
+    "North Chicago, IL"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797808522000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797811771565
+  },
   {
    "key": "simplify:385fd0f8-e3ce-4283-a3d2-9aacbd7c6ef9",
    "company": "Oracle",
@@ -5756,25 +5775,6 @@
    "stretch": false,
    "sponsorship": "unknown",
    "posted": 1796947388000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1796986639708
-  },
-  {
-   "key": "simplify:3de1a1ce-c953-44c7-a406-b3ffe95cfb4d",
-   "company": "Torch Technologies",
-   "title": "Entry-Level Systems Engineer/Analyst",
-   "url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Redstone-Arsenal-AL/Entry-Level-Systems-Engineer-Analyst_R2298-1",
-   "locations": [
-    "Huntsville, AL"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1796947212000,
    "source": "SimplifyJobs new-grad",
    "fromAtsBoard": false,
    "score": 0,
