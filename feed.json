@@ -1,6 +1,122 @@
 {
- "updatedAt": "2026-12-22T17:30:02.429Z",
+ "updatedAt": "2026-12-22T22:24:02.637Z",
  "jobs": [
+  {
+   "key": "simplify:3b93db6e-bfcc-48bb-8832-2f48df06490b",
+   "company": "Intuitive Surgical",
+   "title": "Computer Vision Software Engineer Intern",
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000168572679",
+   "locations": [
+    "Sunnyvale, CA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797968907000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797978241967
+  },
+  {
+   "key": "simplify:c383e0a7-a677-4277-bae2-f8c9e484b5ec",
+   "company": "Illinois Tool Works",
+   "title": "Software Development Intern",
+   "url": "https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781",
+   "locations": [
+    "Washington, DC"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797968570000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797978241967
+  },
+  {
+   "key": "simplify:f82a9f29-9d04-4082-8584-c886e1f91265",
+   "company": "AeroVironment",
+   "title": "Software Engineer Intern",
+   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_8620",
+   "locations": [
+    "Simi Valley, CA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797969843000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797978241967
+  },
+  {
+   "key": "simplify:35d13256-2877-45bc-b286-19999d397f0b",
+   "company": "Amentum",
+   "title": "Junior C or C++ Developer",
+   "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Junior-C-or-C---Developer_R0179112",
+   "locations": [
+    "Dahlgren, VA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797967443000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797978241967
+  },
+  {
+   "key": "simplify:60bc5727-fff7-47f4-b274-560b8f01ca50",
+   "company": "CDPHP",
+   "title": "Software Engineer",
+   "url": "https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Dewitt/Software-Engineer_JR104456-2",
+   "locations": [
+    "Rochester, NY",
+    "De Witt, NY",
+    "Utica, NY"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797966915000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797978241967
+  },
+  {
+   "key": "simplify:24489238-a3f5-4f65-8bc0-159951e35c2d",
+   "company": "PNC Financial Services",
+   "title": "Software Engineer Associate - Multiple Teams",
+   "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer-Associate--Python--APIs--OCP-Kubernetes--Nvidia-GPUs-_R244868",
+   "locations": [
+    "Pittsburgh, PA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797967884000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797978241967
+  },
   {
    "key": "simplify:e35d18ac-e509-451b-a45c-0f855f65e5ba",
    "company": "NVIDIA",
@@ -5663,120 +5779,6 @@
    "sponsorship": "unknown",
    "posted": 1797032742000,
    "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797048247920
-  },
-  {
-   "key": "simplify:a470dd9d-2503-4210-b9bc-14130164d144",
-   "company": "Zebra Technologies",
-   "title": "Software Engineer Intern",
-   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651",
-   "locations": [
-    "Lincolnshire, IL"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797031824000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797048247920
-  },
-  {
-   "key": "simplify:b3403258-e475-413a-95d2-36c544895c93",
-   "company": "Tesla",
-   "title": "Product Engineer Intern - Applications Engineering",
-   "url": "https://www.tesla.com/careers/search/job/292724",
-   "locations": [
-    "Fremont, CA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797043876000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797048247920
-  },
-  {
-   "key": "simplify:d638e615-4c8a-4877-8d5d-44b08f44669d",
-   "company": "Entrust",
-   "title": "AI Software Developer 1",
-   "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004509",
-   "locations": [
-    "Shakopee, MN"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797002705000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797048247920
-  },
-  {
-   "key": "simplify:5bf725cd-3194-4b95-b38d-bdce71a7cf23",
-   "company": "Medline",
-   "title": "Associate Engineer Gross Margin Improvement",
-   "url": "https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/MFG---Alpharetta-GA/Associate-Engineer-Gross-Margin-Improvement_R2624464",
-   "locations": [
-    "Alpharetta, GA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797004095000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797048247920
-  },
-  {
-   "key": "simplify:57cd1391-688b-4573-80e7-d8644566e77f",
-   "company": "Zotec Partners",
-   "title": "Software Engineer 1",
-   "url": "https://zotecpartners.applytojob.com/apply/Yj3d5IlEsm/Software-Engineer-I",
-   "locations": [
-    "Carmel, IN"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797003943000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797048247920
-  },
-  {
-   "key": "simplify:adbb35fc-d4ab-48fb-b665-a286175fee8f",
-   "company": "St. Jude Children's Research Hospital",
-   "title": "AI Scientific Computing Engineer",
-   "url": "https://stjude.wd1.myworkdayjobs.com/stjude/job/Memphis-TN/AI-Scientific-Computing-Engineer_JR8286-1",
-   "locations": [
-    "Memphis, TN"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797031483000,
-   "source": "SimplifyJobs new-grad",
    "fromAtsBoard": false,
    "score": 0,
    "matchedWords": [],
