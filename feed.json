@@ -1,6 +1,44 @@
 {
- "updatedAt": "2026-12-22T02:58:39.069Z",
+ "updatedAt": "2026-12-22T10:00:16.762Z",
  "jobs": [
+  {
+   "key": "simplify:43c4cc87-35f9-450e-8475-809343c44a05",
+   "company": "Tesla",
+   "title": "Software Engineer Intern - Integration Tools",
+   "url": "https://www.tesla.com/careers/search/job/293543",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797908262000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797933615726
+  },
+  {
+   "key": "simplify:0af94a02-ac66-4fee-935b-05d008b6f28a",
+   "company": "Trimble",
+   "title": "Software Engineer",
+   "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Engineer_R57531",
+   "locations": [
+    "Westminster, CO"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797906972000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797933615726
+  },
   {
    "key": "simplify:7318422d-42da-4f8a-8144-95e27d485c1f",
    "company": "Seagate Technology",
@@ -5738,45 +5776,6 @@
    "stretch": false,
    "sponsorship": "unknown",
    "posted": 1797030944000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797048247920
-  },
-  {
-   "key": "simplify:decaef0e-b6e5-4e3f-b3fb-a5aac4d1b57d",
-   "company": "University of Chicago",
-   "title": "Software Engineer",
-   "url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Software-Engineer_JR36052",
-   "locations": [
-    "Chicago, IL"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797030545000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797048247920
-  },
-  {
-   "key": "simplify:c8b0881d-e7d4-41f3-9254-1465a13224a3",
-   "company": "DMC Engineering",
-   "title": "Entry Level Software Engineer",
-   "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509035008",
-   "locations": [
-    "Seattle, WA",
-    "Chicago, IL"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797033422000,
    "source": "SimplifyJobs new-grad",
    "fromAtsBoard": false,
    "score": 0,
