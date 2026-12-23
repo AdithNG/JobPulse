@@ -1,6 +1,240 @@
 {
- "updatedAt": "2026-12-22T22:24:02.637Z",
+ "updatedAt": "2026-12-23T02:50:32.990Z",
  "jobs": [
+  {
+   "key": "simplify:f611ea58-154b-46b4-b432-75ce50130362",
+   "company": "Amazon",
+   "title": "Software Engineer Early Career - AWS Data Services",
+   "url": "https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us",
+   "locations": [
+    "Boston, MA",
+    "Seattle, WA",
+    "Austin, TX"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797980851000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 19,
+   "matchedWords": [
+    "aws"
+   ],
+   "firstSeen": 1797994231432
+  },
+  {
+   "key": "simplify:d7f77a23-ce75-47a4-8cf4-c9f143a06fc4",
+   "company": "NVIDIA",
+   "title": "Software Engineer New Grad - Full Stack",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572",
+   "locations": [
+    "United States"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797981878000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 14,
+   "matchedWords": [
+    "full stack"
+   ],
+   "firstSeen": 1797994231432
+  },
+  {
+   "key": "simplify:656714f0-d110-4133-a1f4-b721d30da10e",
+   "company": "CYLNDR Studios",
+   "title": "Junior Developer Intern",
+   "url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153",
+   "locations": [
+    "Durham, NC"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797981340000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797994231432
+  },
+  {
+   "key": "simplify:fe0db99d-61fa-402c-8cf8-e0d2df0d44d3",
+   "company": "Faith Technologies",
+   "title": "Data Engineering Intern",
+   "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513",
+   "locations": [
+    "Menasha, WI"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797981142000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797994231432
+  },
+  {
+   "key": "simplify:d436c6e6-d816-44ff-bbdc-3ac270816638",
+   "company": "Faith Technologies",
+   "title": "AI Engineer Intern",
+   "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516",
+   "locations": [
+    "Menasha, WI"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797981141000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797994231432
+  },
+  {
+   "key": "simplify:c2fb55ff-d001-4192-84fd-a1c80a26bfa5",
+   "company": "Tesla",
+   "title": "Cell Engineer Intern - Cell Qualification, Fleet Analysis",
+   "url": "https://www.tesla.com/careers/search/job/293429",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797981153000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797994231432
+  },
+  {
+   "key": "simplify:2f738a0e-23c8-4541-b02d-a7e3c225935e",
+   "company": "Amentum",
+   "title": "Software Engineer Intern",
+   "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117",
+   "locations": [
+    "Huntsville, AL"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797980976000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797994231432
+  },
+  {
+   "key": "simplify:f082c9e2-00a0-4f14-8c76-7e7e380d2a6e",
+   "company": "Bloom Energy",
+   "title": "System Test Engineering Software Intern",
+   "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946",
+   "locations": [
+    "Fremont, CA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797983282000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797994231432
+  },
+  {
+   "key": "simplify:e2813b69-1675-4ff4-b2d0-936fc8f99612",
+   "company": "Infleqtion",
+   "title": "Quantum Software Intern",
+   "url": "https://apply.workable.com/infleqtion/j/EB77DE8198/apply",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1797982259000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797994231432
+  },
+  {
+   "key": "simplify:6c4b22ee-51ba-421a-9de9-085ca84deb26",
+   "company": "Tangram Flex",
+   "title": "Software Engineer 1",
+   "url": "https://tangramflex.bamboohr.com/careers/157/",
+   "locations": [
+    "Dayton, OH"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797983823000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797994231432
+  },
+  {
+   "key": "simplify:d66cd60d-b39a-4db1-a633-63220427b693",
+   "company": "Zendrop",
+   "title": "AI-First Fullstack Developer – Early Career",
+   "url": "https://zendrop.bamboohr.com/careers/53/",
+   "locations": [
+    "West Palm Beach, FL"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797984002000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797994231432
+  },
+  {
+   "key": "simplify:18acb3ba-d391-4e79-9cb3-69d162301d5a",
+   "company": "Iowa State University",
+   "title": "Software Developer 1",
+   "url": "https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20451",
+   "locations": [
+    "Ames, IA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1797984040000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1797994231432
+  },
   {
    "key": "simplify:3b93db6e-bfcc-48bb-8832-2f48df06490b",
    "company": "Intuitive Surgical",
@@ -5547,242 +5781,6 @@
    "score": 0,
    "matchedWords": [],
    "firstSeen": 1797251022340
-  },
-  {
-   "key": "simplify:f24645a1-ab9d-4fd5-8bbe-dd84d887feaa",
-   "company": "Oracle",
-   "title": "Platform Software Engineer Intern",
-   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768",
-   "locations": [
-    "United States"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "internship",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797061901000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797104292604
-  },
-  {
-   "key": "simplify:59caea59-bda5-463f-87d3-5482d5221d4f",
-   "company": "Oracle",
-   "title": "Application Software Engineer New Grad Intern",
-   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769",
-   "locations": [
-    "United States"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "internship",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797061902000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797104292604
-  },
-  {
-   "key": "simplify:906cc64b-3a32-451e-b081-5cded6da415b",
-   "company": "T-Mobile",
-   "title": "Fintech Platforms Software Engineer Intern",
-   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594",
-   "locations": [
-    "Frisco, TX"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797030569000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 19,
-   "matchedWords": [
-    "fintech"
-   ],
-   "firstSeen": 1797048247920
-  },
-  {
-   "key": "simplify:e660a39a-5321-40ed-b8e3-faaf848c2305",
-   "company": "Oracle",
-   "title": "Software Engineer - Core Infrastructure",
-   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352948",
-   "locations": [
-    "Nashville, TN"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797041882000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 17,
-   "matchedWords": [
-    "infrastructure"
-   ],
-   "firstSeen": 1797048247920
-  },
-  {
-   "key": "simplify:083d3c3d-2c2a-4b76-b862-7134e9c9a2f5",
-   "company": "Oracle",
-   "title": "Software Engineer - Core Infrastructure Engineer",
-   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352971",
-   "locations": [
-    "Nashville, TN"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797041882000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 17,
-   "matchedWords": [
-    "infrastructure"
-   ],
-   "firstSeen": 1797048247920
-  },
-  {
-   "key": "simplify:cd4aa004-b8d9-4360-b2ab-fc2f4aef187c",
-   "company": "Smartsheet",
-   "title": "Software Engineer Intern - AI Experience Team",
-   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285",
-   "locations": [
-    "Bellevue, WA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797031654000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797048247920
-  },
-  {
-   "key": "simplify:79276c2f-7ef7-404d-842a-abbcfff8b91f",
-   "company": "Veradigm",
-   "title": "Software Development Intern",
-   "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Software-Development-Intern_JR11267",
-   "locations": [
-    "Raleigh, NC"
-   ],
-   "term": "Spring 2027",
-   "roleType": "internship",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797031623000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797048247920
-  },
-  {
-   "key": "simplify:94cc829e-89ec-46d2-b39a-3c7032fe7fef",
-   "company": "T-Mobile",
-   "title": "Software Engineer Intern",
-   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ384171",
-   "locations": [
-    "Overland Park, KS"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797030570000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797048247920
-  },
-  {
-   "key": "simplify:038b8525-cafe-47ed-8d81-21340785a639",
-   "company": "APEX Analytix",
-   "title": "Application Developer Intern",
-   "url": "https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a",
-   "locations": [
-    "Greensboro, NC"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797030600000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797048247920
-  },
-  {
-   "key": "simplify:8e1476b1-8e54-4dd1-819e-be3e25468f5c",
-   "company": "Philadelphia Gas Works",
-   "title": "Data Science Intern - Engineering Services",
-   "url": "https://careers-pgworks.icims.com/jobs/2226/job?in_iframe=1&mobile=true&needsRedirect=false",
-   "locations": [
-    "Philadelphia, PA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797030586000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797048247920
-  },
-  {
-   "key": "simplify:606ffa6b-cd23-4a70-a88e-dfee1837832f",
-   "company": "Motorola Solutions",
-   "title": "Software Engineer Cybersecurity Services Intern",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1",
-   "locations": [
-    "Salt Lake City, UT",
-    "Remote in USA",
-    "Chicago, IL"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797033282000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797048247920
-  },
-  {
-   "key": "simplify:dc906330-d6bf-4d13-923a-2977c46b92f9",
-   "company": "General Dynamics Information Technology",
-   "title": "Artificial Intelligence / Software Developer Intern",
-   "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1",
-   "locations": [
-    "Sterling, VA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797032742000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797048247920
   }
  ]
 }
