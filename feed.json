@@ -1,6 +1,181 @@
 {
- "updatedAt": "2026-12-23T09:25:10.059Z",
+ "updatedAt": "2026-12-23T16:49:49.259Z",
  "jobs": [
+  {
+   "key": "simplify:8e0dafd5-3711-43fa-bbe8-8856ce9d0c60",
+   "company": "Starbucks",
+   "title": "Full Stack Engineer 1 - Data & AI Experience Engineering, Engineering",
+   "url": "https://starbucks.eightfold.ai/careers/job/481082499488",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798040745000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 14,
+   "matchedWords": [
+    "full stack"
+   ],
+   "firstSeen": 1798044587667
+  },
+  {
+   "key": "simplify:ed86cfbf-d3f7-485a-bdf2-6e86427d28d3",
+   "company": "United Educators",
+   "title": "Data Engineer Intern",
+   "url": "https://www.ue.org/about-ue/careers/job-openings?gh_jid=5326313007",
+   "locations": [
+    "Bethesda, MD"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798038741000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798044587667
+  },
+  {
+   "key": "simplify:3bb9d1f0-efc9-44ab-8adb-f47d192cad84",
+   "company": "Aflac",
+   "title": "IT Data Engineer 1 - AI/LLM",
+   "url": "https://careers.aflac.com/job/IT-Data-Engineer-I-(AILLM's)-GA-31999/1459299500/?ats=successfactors",
+   "locations": [
+    "Remote in USA",
+    "United States"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798022227000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798044587667
+  },
+  {
+   "key": "simplify:82de73f2-2156-4192-b53f-44970cc9da4c",
+   "company": "Immersion Consulting",
+   "title": "Analyst – Junior Software Engineer",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738154",
+   "locations": [
+    "Annapolis, MD"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798021863000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798044587667
+  },
+  {
+   "key": "simplify:1aed3017-5705-4524-a1c8-62c4ef3f9685",
+   "company": "Nokia Federal Solutions",
+   "title": "Software Engineer 1 - AI/ML",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4429904",
+   "locations": [
+    "Chantilly, VA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798023662000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798044587667
+  },
+  {
+   "key": "simplify:f857f94a-8bfe-408c-9cf1-f827965c587d",
+   "company": "Dow Chemical Company",
+   "title": "Associate Software Engineer",
+   "url": "https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Midland-MI-USA/Associate-Software-Engineer_R2069479",
+   "locations": [
+    "Houston, TX",
+    "Midland, MI"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798031701000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798044587667
+  },
+  {
+   "key": "simplify:ad2b1131-c4ce-4633-a2a5-276399662127",
+   "company": "Walmart",
+   "title": "Software Engineer 2",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Software-Engineer-II_R-2734440-2",
+   "locations": [
+    "Bentonville, AR"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798035683000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798044587667
+  },
+  {
+   "key": "simplify:fea0962a-f41a-4ce0-96bb-cba68396ff4b",
+   "company": "Consumer Direct Care Network",
+   "title": "IT Data Engineer 1",
+   "url": "https://cdcn.avature.net/careers/JobDetail/10148",
+   "locations": [
+    "Remote in USA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798040569000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798044587667
+  },
+  {
+   "key": "simplify:44b4c193-6f2d-46bf-bc00-a6f5740683fc",
+   "company": "Argonne National Laboratory",
+   "title": "Assistant Software Engineer - Data Systems",
+   "url": "https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Assistant-Software-Engineer--Data-Systems_423909-1",
+   "locations": [
+    "Lemont, IL"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798039816000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798044587667
+  },
   {
    "key": "simplify:f611ea58-154b-46b4-b432-75ce50130362",
    "company": "Amazon",
@@ -5610,177 +5785,6 @@
    "score": 0,
    "matchedWords": [],
    "firstSeen": 1797329763910
-  },
-  {
-   "key": "simplify:4b60950a-bfc6-486f-aeb2-81d33f8bc2a6",
-   "company": "Super Micro Computer",
-   "title": "Software Engineer - Switch Design",
-   "url": "https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Switch-Design-Cali/1458631000/?ats=successfactors",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797303247000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797329763910
-  },
-  {
-   "key": "simplify:99862a1c-0ee4-48da-b1f2-cedb287f4aa1",
-   "company": "Super Micro Computer",
-   "title": "Software Engineer",
-   "url": "https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1458633100/?ats=successfactors",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797303247000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797329763910
-  },
-  {
-   "key": "simplify:bb9ff999-23a1-491e-90a2-88c5536fecd0",
-   "company": "Hewlett Packard Enterprise",
-   "title": "Research Engineer",
-   "url": "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Research-Engineer_1206781-1",
-   "locations": [
-    "Milpitas, CA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797312927000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797329763910
-  },
-  {
-   "key": "simplify:64229d89-7681-4284-9299-184a64384ab1",
-   "company": "Hewlett Packard Enterprise",
-   "title": "Storage Systems/Software Engineer",
-   "url": "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1215626-1",
-   "locations": [
-    "Andover, MA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797312781000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797329763910
-  },
-  {
-   "key": "simplify:ad3343b8-c98c-4523-8ed8-70f2d7589491",
-   "company": "Hewlett Packard Enterprise",
-   "title": "Linux Software Engineer",
-   "url": "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Roseville-California-United-States-of-America/Linux-Software-engineer_1217876-1",
-   "locations": [
-    "Roseville, CA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797312847000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797329763910
-  },
-  {
-   "key": "simplify:8912f875-586b-4416-9d66-bf20d4607d35",
-   "company": "Invenergy",
-   "title": "Data Engineer Intern - Operations Engineering",
-   "url": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1",
-   "locations": [
-    "Chicago, IL"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797234501000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797251022340
-  },
-  {
-   "key": "simplify:d1581ef1-7c94-4a8c-a443-9ed14d3b3953",
-   "company": "Persona AI",
-   "title": "Engineer 1 - Perception",
-   "url": "https://jobs.ashbyhq.com/persona.ai/7f823766-f874-4406-b2a4-86bb79d34bf6/application?embed=true",
-   "locations": [
-    "Houston, TX"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797206970000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797251022340
-  },
-  {
-   "key": "simplify:33ef5292-f99c-4a01-89fc-c928185a05dd",
-   "company": "Weekday AI",
-   "title": "Software Engineer - AI Expert",
-   "url": "https://apply.workable.com/weekday-1/j/06CE642BF0/apply",
-   "locations": [
-    "Remote in USA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797240782000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797251022340
-  },
-  {
-   "key": "simplify:8318eb90-b6e0-4e78-8461-996c51a336ea",
-   "company": "zaimler",
-   "title": "Software Engineer - Query Engine",
-   "url": "https://jobs.lever.co/zaimler/28868c70-2d24-4446-9d9f-fa89f0649b02/apply",
-   "locations": [
-    "San Mateo, CA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797242627000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797251022340
   }
  ]
 }
