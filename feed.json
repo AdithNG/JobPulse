@@ -1,6 +1,180 @@
 {
- "updatedAt": "2026-12-23T16:49:49.259Z",
+ "updatedAt": "2026-12-23T21:43:22.812Z",
  "jobs": [
+  {
+   "key": "simplify:326049be-dc2b-4beb-b3cb-036323cd6315",
+   "company": "neurohire.ai",
+   "title": "Full Stack Developer",
+   "url": "https://apply.workable.com/neurohire-dot-a-i/j/18DFD3E095/apply",
+   "locations": [
+    "Remote in USA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798055823000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 14,
+   "matchedWords": [
+    "full stack"
+   ],
+   "firstSeen": 1798062201768
+  },
+  {
+   "key": "simplify:de1abc5c-c906-484c-8bd5-84c8c6405386",
+   "company": "Neurocrine Biosciences",
+   "title": "Clinical Solutions Data Engineering Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597",
+   "locations": [
+    "San Diego, CA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798053843000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798062201768
+  },
+  {
+   "key": "simplify:6e72cc56-34bb-49b8-ba79-ce2c25358c1e",
+   "company": "Samsung Research America",
+   "title": "Research Intern - Agentic Browser Research Engineer",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798056196000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798062201768
+  },
+  {
+   "key": "simplify:e407ebe7-e89d-4adc-bbbf-239ed8bea3bd",
+   "company": "Vanguard",
+   "title": "Application Engineer 1",
+   "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/contractors_restricted/job/Malvern-PA/Application-Engineer---I_184851",
+   "locations": [
+    "Malvern, PA",
+    "Charlotte, NC"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798053694000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798062201768
+  },
+  {
+   "key": "simplify:5766048d-a362-4cec-98be-e313e4e6a838",
+   "company": "Siemens",
+   "title": "Software Engineer - C++ / Digital Logic Design",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/534061",
+   "locations": [
+    "Burlington, MA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798053121000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798062201768
+  },
+  {
+   "key": "simplify:c92b03ed-74a4-4dfa-8a11-a94115e1a90a",
+   "company": "Intel",
+   "title": "GPU Software Development Engineer",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Folsom/GPU-Software-Development-Engineer_JR0290324",
+   "locations": [
+    "Folsom, CA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798054974000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798062201768
+  },
+  {
+   "key": "simplify:b5ee9f15-8ce7-4778-87fd-0e91c41303a1",
+   "company": "Cognitiv",
+   "title": "Machine Learning Engineer New Grad - Features",
+   "url": "https://job-boards.greenhouse.io/cognitiv/jobs/4567394009",
+   "locations": [
+    "San Mateo, CA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798054398000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798062201768
+  },
+  {
+   "key": "simplify:21513e3f-678b-43e5-bd4e-39383e77b871",
+   "company": "Datalab USA",
+   "title": "Production Programmer – Entry Level SQL Developer",
+   "url": "https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28/apply",
+   "locations": [
+    "Germantown, MD"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798054216000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798062201768
+  },
+  {
+   "key": "simplify:3ceff15f-0648-481f-9be7-345057341b40",
+   "company": "GreatAmerica Financial Services",
+   "title": "Software Engineer 1",
+   "url": "https://greatamerica.wd12.myworkdayjobs.com/en-US/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1",
+   "locations": [
+    "Cedar Rapids, IA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798056929000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798062201768
+  },
   {
    "key": "simplify:8e0dafd5-3711-43fa-bbe8-8856ce9d0c60",
    "company": "Starbucks",
@@ -5609,177 +5783,6 @@
    "stretch": false,
    "sponsorship": "unknown",
    "posted": 1797292672000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797329763910
-  },
-  {
-   "key": "simplify:ca5baefd-cc9b-4f56-b954-3f1f9b43338e",
-   "company": "Northrop Grumman",
-   "title": "Associate Software Systems Engineer - Engineering Knowledge Systems",
-   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Associate-Software-Systems-Engineer---Engineering-Knowledge-Systems---Linthicum-MD_R10264117",
-   "locations": [
-    "Linthicum Heights, MD"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797292298000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797329763910
-  },
-  {
-   "key": "simplify:2137eb52-3096-4ec1-b9c7-f912d1888059",
-   "company": "TXSE",
-   "title": "Core Exchange Developer",
-   "url": "https://jobs.lever.co/txse/5853e3e9-24d2-4c36-b23f-d527fa911a21/apply",
-   "locations": [
-    "Dallas, TX"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797291903000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797329763910
-  },
-  {
-   "key": "simplify:e69c889d-a0a2-48cf-a8c1-bd7aba306288",
-   "company": "Google",
-   "title": "Research Engineer - Polaris",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/93417524359504582",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797291730000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797329763910
-  },
-  {
-   "key": "simplify:536f609d-0148-42fb-83f9-d7fbfc4ce289",
-   "company": "Kafene",
-   "title": "Revenue Operations Automation Engineer",
-   "url": "https://jobs.ashbyhq.com/kafene/31972f87-adeb-482f-a44e-1af758ff1d7c/application?embed=true",
-   "locations": [
-    "Remote in USA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797291545000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797329763910
-  },
-  {
-   "key": "simplify:9e8cb023-db8b-4685-9ad8-992b79b5d934",
-   "company": "Capgemini",
-   "title": "Junior AI-Native Software Engineer",
-   "url": "https://careers.capgemini.com/job/New-York-Junior-AI-Native-Software-Engineer/1466031033/?ats=successfactors",
-   "locations": [
-    "Atlanta, GA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797293344000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797329763910
-  },
-  {
-   "key": "simplify:eb1f8219-70df-47d9-9181-f1b942f4f752",
-   "company": "Carnegie Mellon University",
-   "title": "Innovation Engineer - Multiple Teams",
-   "url": "https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/Innovation-Engineer---Institute-for-Computer-Aided-Reasoning-in-Mathematics--ICARM----Office-of-the-Vice-President-for-Research_2025453",
-   "locations": [
-    "Pittsburgh, PA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797293161000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797329763910
-  },
-  {
-   "key": "simplify:066edb83-9113-4012-ade3-51796e9ff856",
-   "company": "Leidos",
-   "title": "Software Developer",
-   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Eagan-MN/Software-Developer_R-00199173",
-   "locations": [
-    "Eagan, MN"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797301275000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797329763910
-  },
-  {
-   "key": "simplify:e951f35f-b0c7-4246-8558-4195a603fe16",
-   "company": "Celestica",
-   "title": "Engineer Graduate Development Program - Program/Project Mgmt",
-   "url": "https://careers.celestica.com/job/San-Jose-Engineer,-ProgramProject-Mgmt-Graduate-Development-Program-CA-95101/1457353633/?ats=successfactors",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797303476000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797329763910
-  },
-  {
-   "key": "simplify:95ed956b-cce6-4ac7-92e6-4710d56abf6d",
-   "company": "Celestica",
-   "title": "Software Engineer Graduate Development Program - Software",
-   "url": "https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors",
-   "locations": [
-    "Austin, TX"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797303479000,
    "source": "SimplifyJobs new-grad",
    "fromAtsBoard": false,
    "score": 0,
