@@ -1,6 +1,64 @@
 {
- "updatedAt": "2026-12-24T01:59:48.653Z",
+ "updatedAt": "2026-12-24T08:42:32.543Z",
  "jobs": [
+  {
+   "key": "simplify:d3316079-b533-4939-9fde-e6eeb4302d9a",
+   "company": "CHS",
+   "title": "Data Engineer - Associate",
+   "url": "https://careers.chsinc.com/job/Inver-Grove-Heights-Data-Engineer,-Associate-MN-55077-1721/1461159000/?ats=successfactors",
+   "locations": [
+    "Inver Grove Heights, MN"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798079222000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798101751732
+  },
+  {
+   "key": "simplify:cced2221-201e-421c-8438-3b28aa656aa6",
+   "company": "Emerson Electric",
+   "title": "Software Developer - C#/.NET",
+   "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014844",
+   "locations": [
+    "Round Rock, TX"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798079222000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798101751732
+  },
+  {
+   "key": "simplify:bfb95fdf-8a36-4810-819a-5d319dc47a82",
+   "company": "Axos Bank",
+   "title": "AI Engineer",
+   "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/AI-Engineer_JR6032-1",
+   "locations": [
+    "Irvine, CA",
+    "San Diego, CA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798081921000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798101751732
+  },
   {
    "key": "simplify:356b3ff2-59b5-4d06-a6c4-be249e8c1f65",
    "company": "Evolve Technology",
@@ -5728,63 +5786,6 @@
    "stretch": false,
    "sponsorship": "unknown",
    "posted": 1797262250000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797329763910
-  },
-  {
-   "key": "simplify:bcedcc59-7078-4cdc-adc7-3a47db4c7898",
-   "company": "ASRC Federal",
-   "title": "Associate Software Engineer",
-   "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/30399",
-   "locations": [
-    "Moorestown, NJ"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797272830000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797329763910
-  },
-  {
-   "key": "simplify:8cdfea89-7a8a-4a4f-95f8-a9ba661d1212",
-   "company": "New Jersey Resources",
-   "title": "Associate Business Application Developer",
-   "url": "https://jobs.dayforcehcm.com/en-US/njr/CANDIDATEPORTAL/jobs/8703",
-   "locations": [
-    "Wall Township, NJ"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797272642000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797329763910
-  },
-  {
-   "key": "simplify:5d6370f7-6e0a-4440-b30b-01e126691703",
-   "company": "NetJets",
-   "title": "Software Engineer - Associate - Njus",
-   "url": "https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineer,-Associate-(NJUS)-OH-43219/1438403200/?ats=successfactors",
-   "locations": [
-    "Columbus, OH"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797272642000,
    "source": "SimplifyJobs new-grad",
    "fromAtsBoard": false,
    "score": 0,
