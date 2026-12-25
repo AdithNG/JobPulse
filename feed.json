@@ -1,6 +1,63 @@
 {
- "updatedAt": "2026-12-24T21:14:31.021Z",
+ "updatedAt": "2026-12-25T01:28:38.337Z",
  "jobs": [
+  {
+   "key": "simplify:508b2abd-c90b-447f-8804-f3826e073ed2",
+   "company": "Nova Biomedical",
+   "title": "Software Engineer 1",
+   "url": "https://job-boards.greenhouse.io/novabiomedical/jobs/4562784009",
+   "locations": [
+    "Waltham, MA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798156126000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798162117064
+  },
+  {
+   "key": "simplify:cb14e7cf-055b-4eff-9e10-ec0e6f3ef684",
+   "company": "Tepa",
+   "title": "Application Developer",
+   "url": "https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Alexandria-VA---Office/Application-Developer_R-00340",
+   "locations": [
+    "Alexandria, VA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798155902000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798162117064
+  },
+  {
+   "key": "simplify:c09a7d6a-caaa-4820-98b7-82469a8a1b19",
+   "company": "Decision Technologies",
+   "title": "Junior Software Engineer",
+   "url": "https://ats.rippling.com/decision-technologies-inc/jobs/a3255405-deb3-4488-8063-1df9b02758ca",
+   "locations": [
+    "Washington, DC"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798155925000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798162117064
+  },
   {
    "key": "simplify:4d50ab84-2e27-449b-92e4-a7f9c6de56a2",
    "company": "Brixmor Property Group",
@@ -5730,63 +5787,6 @@
    "stretch": true,
    "sponsorship": "unknown",
    "posted": 1797275375000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797329763910
-  },
-  {
-   "key": "simplify:9088bc56-a67d-4af7-b70d-296cb0a309b1",
-   "company": "Aptima",
-   "title": "Research Engineer Intern - Human-AI Systems",
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689641",
-   "locations": [
-    "Woburn, MA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797275352000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797329763910
-  },
-  {
-   "key": "simplify:7643efaa-b9a2-446e-aadd-0ba933290fe5",
-   "company": "Propio Language Services",
-   "title": "AI Engineering Intern",
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4587542",
-   "locations": [
-    "Overland Park, KS"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797275352000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797329763910
-  },
-  {
-   "key": "simplify:01992d36-3007-4894-bac2-d41be31ace5d",
-   "company": "Aptima",
-   "title": "Software Engineer Intern",
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662",
-   "locations": [
-    "Fairborn, OH"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797275352000,
    "source": "SimplifyJobs internships",
    "fromAtsBoard": false,
    "score": 0,
