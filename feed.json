@@ -1,6 +1,44 @@
 {
- "updatedAt": "2026-12-25T08:00:59.351Z",
+ "updatedAt": "2026-12-25T15:39:02.535Z",
  "jobs": [
+  {
+   "key": "simplify:aca06bb4-a1c1-4bf1-8bb9-51d7cf8787b3",
+   "company": "Takeda",
+   "title": "Process Data Engineer Intern",
+   "url": "https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Process-Data-Engineer-Intern_R0193752",
+   "locations": [
+    "Lexington, MA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798210017000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798213141660
+  },
+  {
+   "key": "simplify:ea31ed9e-2978-4ecc-8aaf-d04d657e17fb",
+   "company": "Brady",
+   "title": "Software Development Intern",
+   "url": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242071800",
+   "locations": [
+    "Milwaukee, WI"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798211532000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798213141660
+  },
   {
    "key": "simplify:508b2abd-c90b-447f-8804-f3826e073ed2",
    "company": "Nova Biomedical",
@@ -5749,44 +5787,6 @@
    "stretch": true,
    "sponsorship": "unknown",
    "posted": 1797273100000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797329763910
-  },
-  {
-   "key": "simplify:e6ec9ed0-2c4f-4a36-af6e-723004a20170",
-   "company": "Aptima",
-   "title": "AI Engineer Intern",
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689571",
-   "locations": [
-    "Woburn, MA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797275352000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797329763910
-  },
-  {
-   "key": "simplify:a84e8cb5-1171-45e8-a133-8323d1f26d4c",
-   "company": "Propio Language Services",
-   "title": "Software Engineer Intern",
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4527240",
-   "locations": [
-    "Overland Park, KS"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797275375000,
    "source": "SimplifyJobs internships",
    "fromAtsBoard": false,
    "score": 0,
