@@ -1,6 +1,141 @@
 {
- "updatedAt": "2026-12-26T18:58:32.556Z",
+ "updatedAt": "2026-12-26T22:42:54.151Z",
  "jobs": [
+  {
+   "key": "simplify:55264efe-184e-4f0a-b8d5-11bdc9275506",
+   "company": "Lynco Products",
+   "title": "Full Stack Software Development Intern",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/979b5f715f14afb063c25e93d8751237/jobs/147363",
+   "locations": [
+    "Milan, IL"
+   ],
+   "term": "Spring 2027",
+   "roleType": "internship",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798312501000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 14,
+   "matchedWords": [
+    "full stack"
+   ],
+   "firstSeen": 1798324973436
+  },
+  {
+   "key": "simplify:942d59a4-d3cc-440a-abfd-64e521a978c1",
+   "company": "Roto",
+   "title": "Creative Developer Intern",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/377a7509b27beb339c9f247923b149f0/jobs/141319",
+   "locations": [
+    "Dublin, OH"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798313221000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798324973436
+  },
+  {
+   "key": "simplify:6f069745-31e1-45f2-af36-bde65c0a7d96",
+   "company": "Publishers Circulation Fulfillment",
+   "title": "IT Intern - Software Development",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470",
+   "locations": [
+    "Remote in USA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798312896000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798324973436
+  },
+  {
+   "key": "simplify:a63a3a7d-47ef-4e36-9d51-def99541d2d8",
+   "company": "City of Saint Paul",
+   "title": "GIS Engineering Intern",
+   "url": "https://www.governmentjobs.com/careers/stpaul/jobs/5563764-0",
+   "locations": [
+    "St Paul, MN"
+   ],
+   "term": "Winter 2027",
+   "roleType": "internship",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798312508000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798324973436
+  },
+  {
+   "key": "simplify:af64a356-c178-4d3d-b73c-28725643fd0e",
+   "company": "Lynco Products",
+   "title": "Front End Developer Intern",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/979b5f715f14afb063c25e93d8751237/jobs/149460",
+   "locations": [
+    "Milan, IL"
+   ],
+   "term": "Spring 2027",
+   "roleType": "internship",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798312515000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798324973436
+  },
+  {
+   "key": "simplify:e6c2365c-4774-4f7d-acce-78707f23bcae",
+   "company": "People, Technology and Processes",
+   "title": "Web Developer / Graphics Design Specialist",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/f22e334739b721bd200b05e79dc87de5/jobs/291103",
+   "locations": [
+    "Fort Cavazos, TX"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798314301000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798324973436
+  },
+  {
+   "key": "simplify:c64223fa-b4dd-471a-822a-6dd2cccd085e",
+   "company": "Isuzu North America Corporation",
+   "title": "Automotive Diagnostic Software Engineer",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/f0c262ee53966c5db93987b5993685e6/jobs/280236",
+   "locations": [
+    "Anaheim, CA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798315743000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798324973436
+  },
   {
    "key": "simplify:4999daf9-7582-4a5a-8c2c-2c7f0932b910",
    "company": "Teradyne",
@@ -5645,142 +5780,6 @@
    "stretch": false,
    "sponsorship": "unknown",
    "posted": 1797638223000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797639464581
-  },
-  {
-   "key": "simplify:54c05737-dad4-42b3-a5f2-2fc929e0791c",
-   "company": "TriNet",
-   "title": "Associate Front-End Developer",
-   "url": "https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004547",
-   "locations": [
-    "Remote in USA",
-    "Atlanta, GA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797638223000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797639464581
-  },
-  {
-   "key": "simplify:b00fa69c-9498-4085-8fff-51ea26c09f35",
-   "company": "Amazon",
-   "title": "Software Development Engineer",
-   "url": "https://amazon.jobs/en/jobs/10508336/software-development-engineer",
-   "locations": [
-    "Seattle, WA",
-    "Cupertino, CA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797638046000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797639464581
-  },
-  {
-   "key": "simplify:52c41999-ffe4-42cd-853e-189bd63c7e09",
-   "company": "Amazon",
-   "title": "Software Development Engineer New Grad - Product Knowledge Store",
-   "url": "https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797638077000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797639464581
-  },
-  {
-   "key": "simplify:b4073114-61ce-4465-8bd7-b87c0defe022",
-   "company": "AssetMark",
-   "title": "Junior Calculations Software Engineer",
-   "url": "https://assetmark.wd5.myworkdayjobs.com/AssetMark_Careers/job/Austin-TX/Junior-Calculations-Software-Engineer_Req-004115",
-   "locations": [
-    "Austin, TX"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797637502000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797639464581
-  },
-  {
-   "key": "simplify:48d68603-8fe0-4683-ae03-566437792ce0",
-   "company": "Horizon Intelligence Labs",
-   "title": "AI Software Engineer",
-   "url": "https://jobs.ashbyhq.com/horizon-intelligence-labs/234a35a4-3657-4368-bc11-9641f0aa2ae7/application?embed=true",
-   "locations": [
-    "Cambridge, MA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797637502000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797639464581
-  },
-  {
-   "key": "simplify:6ab9c691-df98-492d-b870-9a8fc509bcaf",
-   "company": "Q2",
-   "title": "Software Engineer",
-   "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13193",
-   "locations": [
-    "Austin, TX"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797637502000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797639464581
-  },
-  {
-   "key": "simplify:54b21254-9142-4483-9c6d-a0186697bf7f",
-   "company": "Jack Henry",
-   "title": "Software Engineer Early Career",
-   "url": "https://jackhenry.avature.net/careers/JobDetail/17462",
-   "locations": [
-    "Monett, MO",
-    "Springfield, MO"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797637384000,
    "source": "SimplifyJobs new-grad",
    "fromAtsBoard": false,
    "score": 0,
