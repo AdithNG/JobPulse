@@ -1,6 +1,25 @@
 {
- "updatedAt": "2026-12-26T01:02:40.011Z",
+ "updatedAt": "2026-12-26T07:15:43.933Z",
  "jobs": [
+  {
+   "key": "simplify:8beaef2a-df88-4b26-93d9-43c4b47f627d",
+   "company": "Leader Bank",
+   "title": "AI & Automation Engineer",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/2d0660f048d1577553c84da2e7e542e0/jobs/236917",
+   "locations": [
+    "Arlington, MA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798251123000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798269342860
+  },
   {
    "key": "simplify:9210cf1f-6213-4b01-abb0-cb8369ea8af3",
    "company": "Britebound",
@@ -5766,25 +5785,6 @@
    "stretch": true,
    "sponsorship": "unknown",
    "posted": 1797465421000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797476030819
-  },
-  {
-   "key": "simplify:0790a4f5-ca92-4aa6-8eb4-c89aae19c2f3",
-   "company": "TerraPower",
-   "title": "AI Developer Intern",
-   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009",
-   "locations": [
-    "Bellevue, WA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797465241000,
    "source": "SimplifyJobs internships",
    "fromAtsBoard": false,
    "score": 0,
