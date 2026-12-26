@@ -1,6 +1,25 @@
 {
- "updatedAt": "2026-12-25T20:53:54.450Z",
+ "updatedAt": "2026-12-26T01:02:40.011Z",
  "jobs": [
+  {
+   "key": "simplify:9210cf1f-6213-4b01-abb0-cb8369ea8af3",
+   "company": "Britebound",
+   "title": "Junior Software Engineer",
+   "url": "https://recruiting.ultipro.com/mas1013mhe/JobBoard/f6cd4db5-9f3a-41cd-ae27-64d67f74f069/OpportunityDetail?opportunityId=e9e6e33c-267e-461e-b3b3-5617c9ae8627",
+   "locations": [
+    "Boston, MA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798241042000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798246958587
+  },
   {
    "key": "simplify:aea3bd1b-cc77-46cb-9160-1daeb9cfb950",
    "company": "Sterling Computers",
@@ -5766,25 +5785,6 @@
    "stretch": true,
    "sponsorship": "unknown",
    "posted": 1797465241000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797476030819
-  },
-  {
-   "key": "simplify:bd869e43-56d8-4d28-8d64-f036b03e469b",
-   "company": "University of Phoenix",
-   "title": "Data Engineer Intern",
-   "url": "https://uop.avature.net/careers/JobDetail/26122",
-   "locations": [
-    "Remote in USA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797465987000,
    "source": "SimplifyJobs internships",
    "fromAtsBoard": false,
    "score": 0,
