@@ -1,6 +1,107 @@
 {
- "updatedAt": "2026-12-27T08:42:12.030Z",
+ "updatedAt": "2026-12-27T15:42:49.963Z",
  "jobs": [
+  {
+   "key": "simplify:50de9d82-3adc-4b62-a776-8edf256d186d",
+   "company": "Bask Health",
+   "title": "Junior Backend Engineer - Platform",
+   "url": "https://apply.workable.com/bask-health-1/j/1A2C5E6D86/apply",
+   "locations": [
+    "Remote in USA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798365961000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 21,
+   "matchedWords": [
+    "backend"
+   ],
+   "firstSeen": 1798386169078
+  },
+  {
+   "key": "simplify:96e4f19b-57ef-4034-bd52-1a226f2996bd",
+   "company": "Bask Health",
+   "title": "Junior Backend Engineer",
+   "url": "https://apply.workable.com/bask-health-1/j/007CBE9F1D/apply",
+   "locations": [
+    "Remote in USA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798369022000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 21,
+   "matchedWords": [
+    "backend"
+   ],
+   "firstSeen": 1798386169078
+  },
+  {
+   "key": "simplify:ab0ff825-4776-4c80-804f-5dc624143d56",
+   "company": "Bask Health",
+   "title": "Junior Full Stack Engineer - Merchant Tools",
+   "url": "https://apply.workable.com/bask-health-1/j/A48E0F40EA/apply",
+   "locations": [
+    "Remote in USA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798369923000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 14,
+   "matchedWords": [
+    "full stack"
+   ],
+   "firstSeen": 1798386169078
+  },
+  {
+   "key": "simplify:06ab8185-decc-4de6-bcec-c5ff55188aae",
+   "company": "FedWriters",
+   "title": "Data Engineer",
+   "url": "https://job-boards.greenhouse.io/fedwritersinc/jobs/4568478009",
+   "locations": [
+    "Arlington County, Arlington, VA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798369923000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798386169078
+  },
+  {
+   "key": "simplify:15f44fe3-53a7-40ff-933f-753f8442c1b9",
+   "company": "Pioneering Evolution",
+   "title": "Junior Software Engineer - .NET/Angular",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6a353f7f-f18f-48ad-ac9e-c2ba710d511c&jobId=9201656471906_1&requisitionId=9201656471906_1",
+   "locations": [
+    "Arlington County, Arlington, VA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798385050000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798386169078
+  },
   {
    "key": "simplify:6ae6fedd-2bf1-4a8e-8194-1a1583ecc04f",
    "company": "Spotlight",
@@ -5689,101 +5790,6 @@
     "backend",
     "full stack"
    ],
-   "firstSeen": 1797639464581
-  },
-  {
-   "key": "simplify:d86007a2-41a4-4d02-a8bf-9ae9bc9a63f8",
-   "company": "Evolve Technology",
-   "title": "Front-End Software Engineer Intern",
-   "url": "https://apply.workable.com/evolv-technology/j/164E81E772/apply",
-   "locations": [
-    "Waltham, MA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797633261000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797639464581
-  },
-  {
-   "key": "simplify:6da7b047-de70-4bef-a910-37743e277f68",
-   "company": "Apex Clean Energy",
-   "title": "Performance Engineering Summer Associate Intern",
-   "url": "https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167964129",
-   "locations": [
-    "Charlottesville, VA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797636266000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797639464581
-  },
-  {
-   "key": "simplify:51d48261-01f8-4ec1-86ff-726615139a8c",
-   "company": "Tesla",
-   "title": "Software Engineer Intern - Vehicle UI Development",
-   "url": "https://www.tesla.com/careers/search/job/283995",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797635744000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797639464581
-  },
-  {
-   "key": "simplify:c542bfbc-502a-4de4-8fe3-87fd3cdba5d4",
-   "company": "Tesla",
-   "title": "Computer Vision Engineer Intern - Cell Qualification",
-   "url": "https://www.tesla.com/careers/search/job/293236",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797635552000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797639464581
-  },
-  {
-   "key": "simplify:af588d24-8d65-42a1-956d-3fb22507f1d7",
-   "company": "Tesla",
-   "title": "Software Engineer Intern - Linux Update Systems",
-   "url": "https://www.tesla.com/careers/search/job/293388",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797635559000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
    "firstSeen": 1797639464581
   }
  ]
