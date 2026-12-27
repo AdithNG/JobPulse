@@ -1,6 +1,63 @@
 {
- "updatedAt": "2026-12-26T22:42:54.151Z",
+ "updatedAt": "2026-12-27T02:01:20.115Z",
  "jobs": [
+  {
+   "key": "simplify:70afa913-db89-4628-8864-09665fd6e0af",
+   "company": "OpenBots",
+   "title": "Junior AI Engineer",
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08d19fedb018d6c4443033b30&id=8a7887a8a1f5f44e01a2079a7ebc0454",
+   "locations": [
+    "Sunrise, FL"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798330690000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798336879410
+  },
+  {
+   "key": "simplify:80041309-8172-42d8-b57f-1a2ab9fbe826",
+   "company": "RealCold",
+   "title": "Associate Integration Developer",
+   "url": "https://realcold.clearcompany.com/careers/jobs/52c6ba14-3073-ca74-d326-12c87a355161/apply",
+   "locations": [
+    "Polk City, FL"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798329820000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798336879410
+  },
+  {
+   "key": "simplify:8e242020-2d94-4220-851a-85be8755a785",
+   "company": "Mobility Ideal Health",
+   "title": "Software Engineer 1",
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68dce8d76018dd6f5b0950d78&id=8a7885a89447f94d019450e44ad12073",
+   "locations": [
+    "Edison, NJ"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798329654000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798336879410
+  },
   {
    "key": "simplify:55264efe-184e-4f0a-b8d5-11bdc9275506",
    "company": "Lynco Products",
@@ -5724,63 +5781,6 @@
    "sponsorship": "unknown",
    "posted": 1797638253000,
    "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797639464581
-  },
-  {
-   "key": "simplify:aff07b84-10b4-4474-a39a-1b2925333c83",
-   "company": "Amazon",
-   "title": "Junior Software Development Engineer Intern",
-   "url": "https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program",
-   "locations": [
-    "Tempe, AZ"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797638260000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797639464581
-  },
-  {
-   "key": "simplify:d7582298-ecd9-4027-af78-1925621f317d",
-   "company": "Amazon",
-   "title": "Junior Software Development Engineer Intern - Junior Developer Program",
-   "url": "https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program",
-   "locations": [
-    "Detroit, MI"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797638087000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797639464581
-  },
-  {
-   "key": "simplify:88b11529-e9ad-4eba-967a-22c05031611a",
-   "company": "SteerBridge",
-   "title": "Junior Software Engineer",
-   "url": "https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a/apply",
-   "locations": [
-    "Vienna, VA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797638223000,
-   "source": "SimplifyJobs new-grad",
    "fromAtsBoard": false,
    "score": 0,
    "matchedWords": [],
