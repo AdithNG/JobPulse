@@ -1,6 +1,44 @@
 {
- "updatedAt": "2026-12-27T02:01:20.115Z",
+ "updatedAt": "2026-12-27T08:42:12.030Z",
  "jobs": [
+  {
+   "key": "simplify:6ae6fedd-2bf1-4a8e-8194-1a1583ecc04f",
+   "company": "Spotlight",
+   "title": "Software Development Intern",
+   "url": "https://careers.spotlightar.com/jobs/751591-software-development-intern?ats=teamtailor",
+   "locations": [
+    "Kansas City, MO"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798339861000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798360930831
+  },
+  {
+   "key": "simplify:6c5e3ece-d5bf-432f-8948-ccbbc02353bb",
+   "company": "Numberly",
+   "title": "Forward Deployed Engineer - AI & Data Analyst",
+   "url": "https://joinus.numberly.com/jobs/8228011-forward-deployed-engineer-ai-data-analyst-vie-new-york?ats=teamtailor",
+   "locations": [
+    "Brooklyn, NY"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798340221000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798360930831
+  },
   {
    "key": "simplify:70afa913-db89-4628-8864-09665fd6e0af",
    "company": "OpenBots",
@@ -5742,44 +5780,6 @@
    "stretch": true,
    "sponsorship": "unknown",
    "posted": 1797635559000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797639464581
-  },
-  {
-   "key": "simplify:160aed5f-e0b7-4db2-a430-f960ce73d55c",
-   "company": "Tesla",
-   "title": "Software Engineer Intern - Robotaxi Experience",
-   "url": "https://www.tesla.com/careers/search/job/293427",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797635558000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797639464581
-  },
-  {
-   "key": "simplify:ce1d8d7a-38fb-40d8-8550-4a7f059a62ea",
-   "company": "Amazon",
-   "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
-   "url": "https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program",
-   "locations": [
-    "Sunnyvale, CA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797638253000,
    "source": "SimplifyJobs internships",
    "fromAtsBoard": false,
    "score": 0,
