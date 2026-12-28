@@ -1,6 +1,65 @@
 {
- "updatedAt": "2026-12-28T00:03:12.701Z",
+ "updatedAt": "2026-12-28T06:28:12.460Z",
  "jobs": [
+  {
+   "key": "simplify:69111ce7-003b-471b-ac27-5daf3fcce344",
+   "company": "NIKSUN",
+   "title": "Junior Engineer - Products, Python",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9206126317777_1&requisitionId=9206126317777_1",
+   "locations": [
+    "Princeton, NJ"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798415676000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 14,
+   "matchedWords": [
+    "python"
+   ],
+   "firstSeen": 1798439291154
+  },
+  {
+   "key": "simplify:d8cc37e5-d2e4-4fa4-9601-269381ecdeb5",
+   "company": "Milwaukee Bucks",
+   "title": "Digital Platforms Developer Intern",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893806172_38&requisitionId=9201893806172_38",
+   "locations": [
+    "Milwaukee, WI"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798417299000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798439291154
+  },
+  {
+   "key": "simplify:feeffa07-f0ca-4e5e-b96f-c807a6f78f74",
+   "company": "Advantest",
+   "title": "AI Automation/Applications Engineer - EDA to ATE Conversion",
+   "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001224596200",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798414921000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798439291154
+  },
   {
    "key": "simplify:1019488b-b98c-449c-b169-9ebcc6a1d9c5",
    "company": "RouteOne",
@@ -5727,63 +5786,6 @@
    "sponsorship": "unknown",
    "posted": 1797639146000,
    "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797658174118
-  },
-  {
-   "key": "simplify:ec1d2ef9-2e6d-48d7-a98c-27e3533c16f3",
-   "company": "Forward Networks",
-   "title": "UI Engineer Intern",
-   "url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797638586000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797658174118
-  },
-  {
-   "key": "simplify:bd7ada29-f71e-424e-8370-4d26909b6805",
-   "company": "Proofpoint",
-   "title": "Software Engineer Intern",
-   "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1",
-   "locations": [
-    "Sunnyvale, CA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797638418000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797658174118
-  },
-  {
-   "key": "simplify:6d445ea5-0a02-4b52-b2d3-23d835b3c077",
-   "company": "Nintendo",
-   "title": "Associate Engineer",
-   "url": "https://careers.nintendo.com/?gh_jid=4557423009",
-   "locations": [
-    "Redmond, WA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797638958000,
-   "source": "SimplifyJobs new-grad",
    "fromAtsBoard": false,
    "score": 0,
    "matchedWords": [],
