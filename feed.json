@@ -1,6 +1,103 @@
 {
- "updatedAt": "2026-12-27T20:13:07.498Z",
+ "updatedAt": "2026-12-28T00:03:12.701Z",
  "jobs": [
+  {
+   "key": "simplify:1019488b-b98c-449c-b169-9ebcc6a1d9c5",
+   "company": "RouteOne",
+   "title": "Software Engineer Intern - Java",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1",
+   "locations": [
+    "Farmington Hills, MI"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798415651000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 14,
+   "matchedWords": [
+    "java"
+   ],
+   "firstSeen": 1798416191800
+  },
+  {
+   "key": "simplify:3a810549-2123-4c4a-9f29-c86db72555c2",
+   "company": "Beech-Nut Nutrition Company",
+   "title": "Engineering Co-op",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201209978359_8&requisitionId=9201209978359_8",
+   "locations": [
+    "Amsterdam, NY"
+   ],
+   "term": "Summer 2027",
+   "roleType": "co-op",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798413903000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798416191800
+  },
+  {
+   "key": "simplify:edfed8bc-68b4-4981-afb9-29803a3a0e05",
+   "company": "OceanFirst Bank",
+   "title": "Department Intern - Data and Engineering",
+   "url": "https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940700",
+   "locations": [
+    "Red Bank, NJ"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798413481000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798416191800
+  },
+  {
+   "key": "simplify:3f1d3a06-f8ec-4c2f-b81c-56f6f9d01fda",
+   "company": "OceanFirst Bank",
+   "title": "Data and Engineering Intern - Data and Engineering",
+   "url": "https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200",
+   "locations": [
+    "Red Bank, NJ"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798413507000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798416191800
+  },
+  {
+   "key": "simplify:0f6b86d9-4675-4785-95d0-5e1eb7c60a7b",
+   "company": "RouteOne",
+   "title": "Software Engineer Intern",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1",
+   "locations": [
+    "Farmington Hills, MI"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798415653000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798416191800
+  },
   {
    "key": "simplify:50de9d82-3adc-4b62-a776-8edf256d186d",
    "company": "Bask Health",
@@ -5691,106 +5788,6 @@
    "score": 0,
    "matchedWords": [],
    "firstSeen": 1797658174118
-  },
-  {
-   "key": "simplify:cb30cc9c-3523-4b53-a4d8-c04b5d929d76",
-   "company": "The Home Depot",
-   "title": "Data Engineer 2",
-   "url": "https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/PENNANT-PARK-ATLANTA---9141/Data-Engineer-II_Req201437",
-   "locations": [
-    "Atlanta, GA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797638625000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797658174118
-  },
-  {
-   "key": "simplify:b74f0561-6a39-40e7-b1a2-39ed9b276808",
-   "company": "Amentum",
-   "title": "Entry Level Software Engineer",
-   "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0178908",
-   "locations": [
-    "Dahlgren, VA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797638586000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797658174118
-  },
-  {
-   "key": "simplify:d3724099-f566-449c-b3a1-6c9c2e3fadf3",
-   "company": "GM Financial",
-   "title": "Software Development Engineer 1 - Multiple Teams",
-   "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261498",
-   "locations": [
-    "Irving, TX"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797638463000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797658174118
-  },
-  {
-   "key": "simplify:fb4266cc-3f6c-4d65-a1fd-a99a883ad9a1",
-   "company": "Apple",
-   "title": "Systems Software Engineer",
-   "url": "https://jobs.apple.com/en-us/details/200700499",
-   "locations": [
-    "San Diego, CA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797645964000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797658174118
-  },
-  {
-   "key": "simplify:05e075e7-e84c-49bb-8e54-71628fe366b4",
-   "company": "Cisco",
-   "title": "Software Engineer Full Stack / Backend 1 Intern",
-   "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924",
-   "locations": [
-    "Research Triangle Park, Durham, NC",
-    "Milpitas, CA",
-    "San Jose, CA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797635892000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 25,
-   "matchedWords": [
-    "backend",
-    "full stack"
-   ],
-   "firstSeen": 1797639464581
   }
  ]
 }
