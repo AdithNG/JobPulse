@@ -1,6 +1,63 @@
 {
- "updatedAt": "2026-12-28T06:28:12.460Z",
+ "updatedAt": "2026-12-28T17:09:54.070Z",
  "jobs": [
+  {
+   "key": "simplify:fcf8c020-5064-42ee-86a2-be3fad6d027a",
+   "company": "Ball",
+   "title": "Sustainability Engineer Intern",
+   "url": "https://jobs.ball.com/corp_packaging/job/Westminster-Intern,-Sustainability-Engineering-CO-80021/1460330300/?ats=successfactors",
+   "locations": [
+    "Westminster, CO"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798455454000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798477793239
+  },
+  {
+   "key": "simplify:1788c70e-16af-4360-9e60-8f2e8da3d0fc",
+   "company": "Applied Technical Services",
+   "title": "Agentic AI Developer Intern",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/1821c6983d9ba3adedfe39848c720b8f/jobs/420564",
+   "locations": [
+    "Marietta, GA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798455999000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798477793239
+  },
+  {
+   "key": "simplify:1520551c-d6ef-4e15-8ace-7c47804f39d7",
+   "company": "DigiFlight",
+   "title": "Software Engineer L1",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=244a96b2-61cf-4805-839d-558c7cbe4e3c&jobId=9200978944902_1&requisitionId=9200978944902_1",
+   "locations": [
+    "Fort Meade, MD"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798470455000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798477793239
+  },
   {
    "key": "simplify:69111ce7-003b-471b-ac27-5daf3fcce344",
    "company": "NIKSUN",
@@ -5733,63 +5790,6 @@
    "score": 0,
    "matchedWords": [],
    "firstSeen": 1797695310175
-  },
-  {
-   "key": "simplify:d47aed2b-a792-486b-be48-a1105a9843bd",
-   "company": "General Dynamics Information Technology",
-   "title": "AI Engineer Associate",
-   "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1",
-   "locations": [
-    "Falls Church, VA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797678368000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797695310175
-  },
-  {
-   "key": "simplify:a01b6daa-fc16-4e66-891f-ca5ed57862c4",
-   "company": "Tesla",
-   "title": "Data Engineer Intern - Fleet Data, Self-Driving",
-   "url": "https://www.tesla.com/careers/search/job/293527",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797675353000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797677873148
-  },
-  {
-   "key": "simplify:d91f917d-b78e-4f11-bcaf-7a10532a3a17",
-   "company": "Rubrik",
-   "title": "Software Engineer Intern - Summer 2027",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797639146000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797658174118
   }
  ]
 }
