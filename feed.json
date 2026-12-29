@@ -1,6 +1,334 @@
 {
- "updatedAt": "2026-12-28T17:09:54.070Z",
+ "updatedAt": "2026-12-29T01:06:44.383Z",
  "jobs": [
+  {
+   "key": "simplify:f80b2255-62b0-4b59-8fd2-2a301b4e6f92",
+   "company": "Codal",
+   "title": "Full Stack Software Engineer Intern",
+   "url": "http://codal.jobs/?gh_jid=5520773008",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798500251000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 14,
+   "matchedWords": [
+    "full stack"
+   ],
+   "firstSeen": 1798506403119
+  },
+  {
+   "key": "simplify:a65f6baf-17a2-4352-b9da-cc9071534345",
+   "company": "United Airlines",
+   "title": "Junior Full Stack Developer",
+   "url": "https://careers.united.com/us/en/job/WHQ00027118",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798499161000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 14,
+   "matchedWords": [
+    "full stack"
+   ],
+   "firstSeen": 1798506403119
+  },
+  {
+   "key": "simplify:da799563-b8c7-4623-a12c-de2dfb9d65ce",
+   "company": "Intel",
+   "title": "AI Software Engineer Intern",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283",
+   "locations": [
+    "Phoenix, AZ"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798485322000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798506403119
+  },
+  {
+   "key": "simplify:1bb9c87b-6f68-43e2-82e6-236286c7a19e",
+   "company": "MTSI",
+   "title": "Software Development Intern",
+   "url": "https://mtsi-va.eightfold.ai/careers/job/1133916568075",
+   "locations": [
+    "St. Louis, MO"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798485124000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798506403119
+  },
+  {
+   "key": "simplify:7d6e37d9-db35-4019-b9be-f9178bd3b1c4",
+   "company": "RWE",
+   "title": "AI Engineer Intern",
+   "url": "https://jobs.rwe.com/RWE/job/Austin-AI-Engineer-Intern,-Summer-2027-TX-78702/1462720233/?ats=successfactors",
+   "locations": [
+    "Austin, TX",
+    "Chicago, IL"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798484761000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798506403119
+  },
+  {
+   "key": "simplify:de191b7b-6642-4f16-ac0e-dcb5dd6b55cf",
+   "company": "Miller Industries, LLC",
+   "title": "Software Development Intern",
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a299e8673c5d3f",
+   "locations": [
+    "Fenton, MI"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798487326000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798506403119
+  },
+  {
+   "key": "simplify:5677d956-cc9a-4210-8718-135659fb83a8",
+   "company": "Maximus",
+   "title": "Software Engineer Intern - Digital Solutions",
+   "url": "https://maximus.avature.net/careers/Job-Description/45786",
+   "locations": [
+    "Princeton, NJ"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798487140000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798506403119
+  },
+  {
+   "key": "simplify:e57d306c-dfd6-49d7-8ef0-702733d06526",
+   "company": "Keurig Dr Pepper",
+   "title": "Maintenance Excellence Data Analyst/Industrial Engineer Co-op - Engineering/Technology",
+   "url": "https://kdrp.eightfold.ai/careers/job/1305714520995",
+   "locations": [
+    "Essex Junction, VT"
+   ],
+   "term": "Winter 2027",
+   "roleType": "co-op",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798486678000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798506403119
+  },
+  {
+   "key": "simplify:aab39075-904c-466f-888b-8e402f885958",
+   "company": "Intuitive Surgical",
+   "title": "Reinforcement Learning Engineer Intern",
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000169163197",
+   "locations": [
+    "Sunnyvale, CA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798488541000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798506403119
+  },
+  {
+   "key": "simplify:9935aa14-83b8-40e3-986a-50d68aed06e6",
+   "company": "Boston Children's Hospital",
+   "title": "Software Engineer Intern",
+   "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762",
+   "locations": [
+    "Boston, MA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798499273000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798506403119
+  },
+  {
+   "key": "simplify:31d91250-a356-4fc3-ac3e-e09052e0d112",
+   "company": "Leonardo DRS",
+   "title": "Software Engineer 1/2 - Radar Software",
+   "url": "https://careers.leonardodrs.com/job/Germantown-Software-Engineer-III-Radar-Software-MD-20876/1439248800/?ats=successfactors",
+   "locations": [
+    "Germantown, MD"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798485726000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798506403119
+  },
+  {
+   "key": "simplify:e989dc62-f94f-47a8-822d-3e2b95a23e54",
+   "company": "NIKSUN",
+   "title": "Junior Engineer, Product Management",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9207477132141_4&requisitionId=9207477132141_4",
+   "locations": [
+    "Princeton, NJ"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798485140000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798506403119
+  },
+  {
+   "key": "simplify:9d9abf7d-5b13-4e95-b646-da3dcce296c3",
+   "company": "MTSI",
+   "title": "Software Engineer",
+   "url": "https://mtsi-va.eightfold.ai/careers/job/1133916401127",
+   "locations": [
+    "Annapolis Junction, MD"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798485124000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798506403119
+  },
+  {
+   "key": "simplify:9b1f9a0f-f3c7-4e7d-aca7-4787526f4fb1",
+   "company": "Microsoft",
+   "title": "Software Engineer",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557159027",
+   "locations": [
+    "Redmond, WA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798487854000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798506403119
+  },
+  {
+   "key": "simplify:fb646042-7362-4176-8adb-17d15c288a2d",
+   "company": "Fiery",
+   "title": "Software Engineer",
+   "url": "https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer-CA-94555/1442582300/?ats=successfactors",
+   "locations": [
+    "Fremont, CA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798488901000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798506403119
+  },
+  {
+   "key": "simplify:28e7bf27-d47c-4132-b708-f015ed141d31",
+   "company": "Fiery",
+   "title": "Software Engineer - Color, RIP & Imaging",
+   "url": "https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer,-Color,-RIP-&-Imaging-CA-94555/1444833500/?ats=successfactors",
+   "locations": [
+    "Fremont, CA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798488901000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798506403119
+  },
+  {
+   "key": "simplify:728b4a21-cf12-475c-89a7-3b69f5c529b0",
+   "company": "AAA Northeast",
+   "title": "Google Dialogflow Developer 1",
+   "url": "https://aaanortheast.pinpointhq.com/en/postings/6487a980-4b9c-4b35-96f7-e8c3c0194162?ats=pinpointhq",
+   "locations": [
+    "Providence, RI"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798500084000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798506403119
+  },
   {
    "key": "simplify:fcf8c020-5064-42ee-86a2-be3fad6d027a",
    "company": "Ball",
@@ -5463,333 +5791,6 @@
    "score": 0,
    "matchedWords": [],
    "firstSeen": 1797889880725
-  },
-  {
-   "key": "simplify:3323951e-d978-4459-9d3a-ffce6f866d39",
-   "company": "ION Group",
-   "title": "Software Developer - 2027 Leadership Development Program",
-   "url": "https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98/apply",
-   "locations": [
-    "Uniondale, NY"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797869578000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797889880725
-  },
-  {
-   "key": "simplify:2b8c7ebd-3a5d-46d9-a21c-a9475ffbb3e9",
-   "company": "Elliott Davis",
-   "title": "Associate Data Engineer",
-   "url": "https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237",
-   "locations": [
-    "Nashville, TN",
-    "Remote in USA",
-    "Raleigh, NC"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797869735000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797889880725
-  },
-  {
-   "key": "simplify:36120c22-081a-421b-932b-b6b8ec80501a",
-   "company": "Greenwood Village South",
-   "title": "Data Engineering Associate",
-   "url": "https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42985",
-   "locations": [
-    "Des Moines, IA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797868803000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797889880725
-  },
-  {
-   "key": "simplify:f67c0acf-97b3-4183-90bb-1cae790e81e3",
-   "company": "RTX",
-   "title": "Software Engineer New Grad",
-   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343",
-   "locations": [
-    "Annapolis, MD"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797868803000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797889880725
-  },
-  {
-   "key": "simplify:a1c24723-2ba8-44cf-99e7-69e7c0cc8523",
-   "company": "PURIS",
-   "title": "Business Intelligence Developer",
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747656",
-   "locations": [
-    "Minneapolis, MN"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797880682000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797889880725
-  },
-  {
-   "key": "simplify:a53a0a6c-340c-4412-b269-dfcc7d3edae2",
-   "company": "tastytrade",
-   "title": "Junior Software Engineer",
-   "url": "https://job-boards.greenhouse.io/tastytrade/jobs/6303681004",
-   "locations": [
-    "Chicago, IL"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797883088000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797889880725
-  },
-  {
-   "key": "simplify:00f745db-8d23-438c-9a96-300500538297",
-   "company": "Tastylive",
-   "title": "Junior Software Engineer",
-   "url": "https://job-boards.greenhouse.io/tastylive/jobs/6303684004",
-   "locations": [
-    "Chicago, IL"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797882689000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797889880725
-  },
-  {
-   "key": "simplify:f73cca89-9c40-48ab-8aa4-7b5236ab70b5",
-   "company": "CenturyLink",
-   "title": "Software Engineer 2 - AI-Native Development & Rapid Prototyping",
-   "url": "https://internaljobs.centurylink.com/job/Remote-SOFTWARE-ENGINEER-II-AI-Native-Development-&-Rapid-Prototyping/1460335000/?ats=successfactors",
-   "locations": [
-    "Remote in USA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797881469000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797889880725
-  },
-  {
-   "key": "simplify:3da26818-1a48-4c7d-b9fa-43aa62f2eb58",
-   "company": "CenturyLink",
-   "title": "Software Engineer 2",
-   "url": "https://internaljobs.centurylink.com/job/WORKS-FROM-HOME-SOFTWARE-ENGINEER-II-San-Jose,-California-CA/1460335300/?ats=successfactors",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797881470000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797889880725
-  },
-  {
-   "key": "simplify:fc43888b-0c84-4fb0-9212-dd4d290c2c83",
-   "company": "Leidos",
-   "title": "Junior Growth Production Engineer",
-   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Junior-Growth-Production-Engineer_R-00199675",
-   "locations": [
-    "Reston, VA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797883585000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797889880725
-  },
-  {
-   "key": "simplify:5c436905-eef2-422f-b464-40076e102e17",
-   "company": "ManTech",
-   "title": "Computer Network Operations Developer Intern",
-   "url": "https://mantech.avature.net/en_US/careers/JobDetail/66031",
-   "locations": [
-    "Aurora, CO",
-    "San Antonio, TX",
-    "Hanover, MD"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797846687000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797860177764
-  },
-  {
-   "key": "simplify:543b0d2b-5053-41c6-b370-5165047f095c",
-   "company": "Weekday AI",
-   "title": "Associate Forward Deployed Engineer",
-   "url": "https://apply.workable.com/weekday-1/j/F7299B70B0/apply",
-   "locations": [
-    "Remote in USA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797841981000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797860177764
-  },
-  {
-   "key": "simplify:1ebf7262-59a4-436a-b566-852705123aaa",
-   "company": "AbbVie",
-   "title": "Business Technology Solutions Intern - Data & Software Engineering, Undergraduate",
-   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017553036",
-   "locations": [
-    "North Chicago, IL"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797808522000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797811771565
-  },
-  {
-   "key": "simplify:385fd0f8-e3ce-4283-a3d2-9aacbd7c6ef9",
-   "company": "Oracle",
-   "title": "Oracle NetSuite Cash & Treasury - Application Software Engineer 2",
-   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354594",
-   "locations": [
-    "Nashville, TN"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797782234000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797788930950
-  },
-  {
-   "key": "simplify:fb7e00be-c06e-4da5-ac90-cfa59bc145fa",
-   "company": "Invesco",
-   "title": "Early Career Engineering Intern",
-   "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341-1",
-   "locations": [
-    "Atlanta, GA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797691296000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797695310175
-  },
-  {
-   "key": "simplify:caac545c-66f9-49ee-812a-fd09427bf227",
-   "company": "Invesco",
-   "title": "Early Career Intern - Engineering",
-   "url": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341",
-   "locations": [
-    "Atlanta, GA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797691295000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797695310175
-  },
-  {
-   "key": "simplify:c9493f89-1c40-4684-9275-70da7b4765a6",
-   "company": "STR",
-   "title": "Software Engineer",
-   "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4727235006",
-   "locations": [
-    "Woburn, MA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797676223000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797695310175
   }
  ]
 }
