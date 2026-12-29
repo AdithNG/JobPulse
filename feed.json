@@ -1,6 +1,83 @@
 {
- "updatedAt": "2026-12-29T16:39:56.693Z",
+ "updatedAt": "2026-12-29T22:26:43.646Z",
  "jobs": [
+  {
+   "key": "simplify:9567fee1-cb2b-4cff-91ac-d3ee1c81463d",
+   "company": "Forj Medical",
+   "title": "Software Engineer Intern - Summer 2027",
+   "url": "https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1073",
+   "locations": [
+    "Vadnais Heights, MN"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798573357000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798583201887
+  },
+  {
+   "key": "simplify:6e181a01-1756-416e-94be-95dd8b21867a",
+   "company": "Forj Medical",
+   "title": "Design Software Engineer Intern",
+   "url": "https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1085",
+   "locations": [
+    "St Paul, MN"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798573357000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798583201887
+  },
+  {
+   "key": "simplify:3e673fbd-e6e1-461e-9ba1-e1164cb220a0",
+   "company": "Qualcomm",
+   "title": "Government Technologies Machine Learning / AI Engineer Intern - Multiple Teams",
+   "url": "https://qualcomm.eightfold.ai/careers/job/446723037891",
+   "locations": [
+    "Boulder, CO",
+    "San Diego, CA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798572641000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798583201887
+  },
+  {
+   "key": "simplify:bf001633-cf95-4fb3-8264-5726499b82e7",
+   "company": "Parsons",
+   "title": "Software Engineer",
+   "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Centreville/Software-Engineer-TS_R190027",
+   "locations": [
+    "Centreville, VA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798573698000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798583201887
+  },
   {
    "key": "simplify:bd5b03cb-9c5e-44be-88d9-cb1a8be7d0c7",
    "company": "Jack Henry",
@@ -5716,82 +5793,6 @@
    "matchedWords": [
     "infrastructure"
    ],
-   "firstSeen": 1797908315954
-  },
-  {
-   "key": "simplify:b894bcf8-a7d1-498c-8afe-d3e2a576a6df",
-   "company": "Entergy",
-   "title": "Student Intern - Data Scientist/Engineering",
-   "url": "https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors",
-   "locations": [
-    "New Orleans, LA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797894810000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797908315954
-  },
-  {
-   "key": "simplify:076ac96c-a10e-4b8c-ac2d-574cc254aa3c",
-   "company": "WEG",
-   "title": "Application Engineer Intern",
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741106",
-   "locations": [
-    "Duluth, GA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797894412000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797908315954
-  },
-  {
-   "key": "simplify:2d6f7f8c-b1c6-4413-a298-81aaa7f4a14b",
-   "company": "ManTech",
-   "title": "C/C++ Developer Intern",
-   "url": "https://mantech.avature.net/en_US/careers/JobDetail/67703",
-   "locations": [
-    "Lexington Park, MD"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797896393000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797908315954
-  },
-  {
-   "key": "simplify:7892f7af-6ba3-4020-966b-f205da662447",
-   "company": "Bessemer Trust",
-   "title": "Software Engineer Intern",
-   "url": "https://myjobs.adp.com/bessemer/job/5001244571500",
-   "locations": [
-    "Woodbridge Township, NJ"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797896201000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
    "firstSeen": 1797908315954
   }
  ]
