@@ -1,6 +1,64 @@
 {
- "updatedAt": "2026-12-29T08:19:18.795Z",
+ "updatedAt": "2026-12-29T16:39:56.693Z",
  "jobs": [
+  {
+   "key": "simplify:bd5b03cb-9c5e-44be-88d9-cb1a8be7d0c7",
+   "company": "Jack Henry",
+   "title": "AI Platform Support Engineer Intern",
+   "url": "https://jackhenry.avature.net/careers/JobDetail/17712",
+   "locations": [
+    "Allen, TX",
+    "Springfield, MO"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798559327000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798562395668
+  },
+  {
+   "key": "simplify:353696a5-0e76-4669-9781-9eb9aa5ddd0f",
+   "company": "Symbotic",
+   "title": "Robotics Controls Engineer New Grad",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807",
+   "locations": [
+    "Wilmington, MA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798540039000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798562395668
+  },
+  {
+   "key": "simplify:463d4cb7-745a-4d1d-bb97-59f5e71f6c69",
+   "company": "Visa",
+   "title": "Data Engineer",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Data-Engineer_REF088064W",
+   "locations": [
+    "Foster City, CA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798541644000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798562395668
+  },
   {
    "key": "simplify:c8aae4f8-3d2e-4eba-b89f-45368fe80ce7",
    "company": "Infosys",
@@ -5730,64 +5788,6 @@
    "stretch": true,
    "sponsorship": "unknown",
    "posted": 1797896201000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797908315954
-  },
-  {
-   "key": "simplify:f86f7e91-c53b-4d47-bfae-2ce5ce9424ad",
-   "company": "Element Biosciences",
-   "title": "Software Development Intern",
-   "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004",
-   "locations": [
-    "San Diego, CA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797895811000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797908315954
-  },
-  {
-   "key": "simplify:383c78ed-5add-4c89-ac47-4ad72c83d9d5",
-   "company": "NVIDIA",
-   "title": "Treasury Accounting AI Solution Engineer Intern",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589",
-   "locations": [
-    "Santa Clara, CA",
-    "United States"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797897782000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797908315954
-  },
-  {
-   "key": "simplify:15bd9c6a-3b5c-41af-8b5f-a79cb3013dbc",
-   "company": "Rolls-Royce Motorcars",
-   "title": "Digitalization Software Developer Intern",
-   "url": "https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors",
-   "locations": [
-    "Woodruff, SC"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797905718000,
    "source": "SimplifyJobs internships",
    "fromAtsBoard": false,
    "score": 0,
