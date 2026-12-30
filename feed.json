@@ -1,6 +1,108 @@
 {
- "updatedAt": "2026-12-30T10:31:07.796Z",
+ "updatedAt": "2026-12-30T17:58:21.175Z",
  "jobs": [
+  {
+   "key": "simplify:7cf54d94-bbed-4254-8ad2-096b48f03d5c",
+   "company": "Westat",
+   "title": "Full Stack AI Engineer - AWS",
+   "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=82&siteid=5197&PageType=JobDetails&jobid=945891",
+   "locations": [
+    "Bethesda, MD"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798644061000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 23,
+   "matchedWords": [
+    "aws",
+    "full stack"
+   ],
+   "firstSeen": 1798653500296
+  },
+  {
+   "key": "simplify:e76090c7-3be4-4d0d-99ec-6ce33ae26e5b",
+   "company": "DC Water",
+   "title": "Water Infrastructure Intern",
+   "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2407",
+   "locations": [
+    "Washington, DC"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798627173000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 17,
+   "matchedWords": [
+    "infrastructure"
+   ],
+   "firstSeen": 1798653500296
+  },
+  {
+   "key": "simplify:6ac2e364-495e-444e-af86-7251d6903028",
+   "company": "DC Water",
+   "title": "Water Infrastructure Intern - Water Infrastructure",
+   "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2405",
+   "locations": [
+    "Washington, DC"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798627178000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 17,
+   "matchedWords": [
+    "infrastructure"
+   ],
+   "firstSeen": 1798653500296
+  },
+  {
+   "key": "simplify:d7ecef97-ba2c-44a0-a1f5-510f8aebcdf9",
+   "company": "DC Water",
+   "title": "Engineering and Technical Services Planning Intern - Multiple Teams",
+   "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2399",
+   "locations": [
+    "Washington, DC"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798627190000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798653500296
+  },
+  {
+   "key": "simplify:9a14fd93-fd38-4aef-b16a-1ab877ceb461",
+   "company": "Loop",
+   "title": "AI Software Engineer New Grad",
+   "url": "https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798644451000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798653500296
+  },
   {
    "key": "simplify:fe95613c-1e1a-496e-83b3-fd9f7fae2de6",
    "company": "Loop",
@@ -5690,103 +5792,6 @@
    "sponsorship": "unknown",
    "posted": 1797968907000,
    "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797978241967
-  },
-  {
-   "key": "simplify:c383e0a7-a677-4277-bae2-f8c9e484b5ec",
-   "company": "Illinois Tool Works",
-   "title": "Software Development Intern",
-   "url": "https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781",
-   "locations": [
-    "Washington, DC"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797968570000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797978241967
-  },
-  {
-   "key": "simplify:f82a9f29-9d04-4082-8584-c886e1f91265",
-   "company": "AeroVironment",
-   "title": "Software Engineer Intern",
-   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_8620",
-   "locations": [
-    "Simi Valley, CA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797969843000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797978241967
-  },
-  {
-   "key": "simplify:35d13256-2877-45bc-b286-19999d397f0b",
-   "company": "Amentum",
-   "title": "Junior C or C++ Developer",
-   "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Junior-C-or-C---Developer_R0179112",
-   "locations": [
-    "Dahlgren, VA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797967443000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797978241967
-  },
-  {
-   "key": "simplify:60bc5727-fff7-47f4-b274-560b8f01ca50",
-   "company": "CDPHP",
-   "title": "Software Engineer",
-   "url": "https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Dewitt/Software-Engineer_JR104456-2",
-   "locations": [
-    "Rochester, NY",
-    "De Witt, NY",
-    "Utica, NY"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797966915000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797978241967
-  },
-  {
-   "key": "simplify:24489238-a3f5-4f65-8bc0-159951e35c2d",
-   "company": "PNC Financial Services",
-   "title": "Software Engineer Associate - Multiple Teams",
-   "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer-Associate--Python--APIs--OCP-Kubernetes--Nvidia-GPUs-_R244868",
-   "locations": [
-    "Pittsburgh, PA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797967884000,
-   "source": "SimplifyJobs new-grad",
    "fromAtsBoard": false,
    "score": 0,
    "matchedWords": [],
