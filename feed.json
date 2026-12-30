@@ -1,6 +1,84 @@
 {
- "updatedAt": "2026-12-30T17:58:21.175Z",
+ "updatedAt": "2026-12-30T23:29:44.626Z",
  "jobs": [
+  {
+   "key": "simplify:042429df-22ed-4bf4-b86e-05716343d4da",
+   "company": "Haemonetics",
+   "title": "Software Development Intern - R&D",
+   "url": "https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359",
+   "locations": [
+    "Boston, MA"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798660463000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798673383785
+  },
+  {
+   "key": "simplify:16e494cd-c3f9-4295-afc1-d865bbfac7e0",
+   "company": "The Jackson Laboratory",
+   "title": "Associate Scientific Software Engineer",
+   "url": "https://thejacksonlaboratory.wd503.myworkdayjobs.com/External_JAX/job/Bar-Harbor-Maine/Associate-Scientific-Software-Engineer_JR006495",
+   "locations": [
+    "Bar Harbor, ME",
+    "Farmington, CT"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798658643000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798673383785
+  },
+  {
+   "key": "simplify:fe34787e-74ec-469e-b5e5-06409210c67f",
+   "company": "Q2",
+   "title": "Software Engineer",
+   "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13280",
+   "locations": [
+    "Austin, TX",
+    "Lincoln, NE"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798659903000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798673383785
+  },
+  {
+   "key": "simplify:66c3d1f6-6f0e-4cc7-8fac-6bbe8c6e8b8a",
+   "company": "Visa",
+   "title": "Software Engineer",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Bellevue-WA/SW-Engineer_REF088996W-2",
+   "locations": [
+    "Bellevue, WA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798661940000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798673383785
+  },
   {
    "key": "simplify:7cf54d94-bbed-4254-8ad2-096b48f03d5c",
    "company": "Westat",
@@ -5720,82 +5798,6 @@
    "score": 0,
    "matchedWords": [],
    "firstSeen": 1797994231432
-  },
-  {
-   "key": "simplify:6c4b22ee-51ba-421a-9de9-085ca84deb26",
-   "company": "Tangram Flex",
-   "title": "Software Engineer 1",
-   "url": "https://tangramflex.bamboohr.com/careers/157/",
-   "locations": [
-    "Dayton, OH"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797983823000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797994231432
-  },
-  {
-   "key": "simplify:d66cd60d-b39a-4db1-a633-63220427b693",
-   "company": "Zendrop",
-   "title": "AI-First Fullstack Developer – Early Career",
-   "url": "https://zendrop.bamboohr.com/careers/53/",
-   "locations": [
-    "West Palm Beach, FL"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797984002000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797994231432
-  },
-  {
-   "key": "simplify:18acb3ba-d391-4e79-9cb3-69d162301d5a",
-   "company": "Iowa State University",
-   "title": "Software Developer 1",
-   "url": "https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20451",
-   "locations": [
-    "Ames, IA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797984040000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797994231432
-  },
-  {
-   "key": "simplify:3b93db6e-bfcc-48bb-8832-2f48df06490b",
-   "company": "Intuitive Surgical",
-   "title": "Computer Vision Software Engineer Intern",
-   "url": "https://jobs.smartrecruiters.com/Intuitive/744000168572679",
-   "locations": [
-    "Sunnyvale, CA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797968907000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797978241967
   }
  ]
 }
