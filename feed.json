@@ -1,6 +1,82 @@
 {
- "updatedAt": "2026-12-29T22:26:43.646Z",
+ "updatedAt": "2026-12-30T02:57:04.159Z",
  "jobs": [
+  {
+   "key": "simplify:fe95613c-1e1a-496e-83b3-fd9f7fae2de6",
+   "company": "Loop",
+   "title": "AI Software Engineer Intern",
+   "url": "https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798586162000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798599422986
+  },
+  {
+   "key": "simplify:3a7d14b9-84c6-4754-a0fc-a27fde38efbe",
+   "company": "Teradyne",
+   "title": "Software Engineering Co-op",
+   "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461696400/?ats=successfactors",
+   "locations": [
+    "North Reading, MA"
+   ],
+   "term": "Spring 2027",
+   "roleType": "co-op",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798585588000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798599422986
+  },
+  {
+   "key": "simplify:aa7b0a07-5766-463b-ac3f-4d6cc2eba1cf",
+   "company": "ENGIE",
+   "title": "Utility Performance Engineer Intern",
+   "url": "https://jobs.engie.com/job/IOWA-CITY-Intern_Utility-Performance-Engineer-IA-52240/1382628755/?ats=successfactors",
+   "locations": [
+    "Iowa City, IA"
+   ],
+   "term": "Winter 2027",
+   "roleType": "internship",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798588895000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798599422986
+  },
+  {
+   "key": "simplify:de42d279-b3e2-46ae-a6a7-dd89840f4eba",
+   "company": "Ventura Foods",
+   "title": "Associate AI Engineer",
+   "url": "https://jobs.venturafoods.com/job/Irvine-Associate-AI-Engineer-CA-92618/1452644800/?ats=successfactors",
+   "locations": [
+    "Irvine, CA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798587722000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798599422986
+  },
   {
    "key": "simplify:9567fee1-cb2b-4cff-91ac-d3ee1c81463d",
    "company": "Forj Medical",
@@ -5715,85 +5791,6 @@
    "score": 0,
    "matchedWords": [],
    "firstSeen": 1797978241967
-  },
-  {
-   "key": "simplify:e35d18ac-e509-451b-a45c-0f855f65e5ba",
-   "company": "NVIDIA",
-   "title": "System Software Engineer New Grad",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573",
-   "locations": [
-    "United States"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797943169000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797960601494
-  },
-  {
-   "key": "simplify:43c4cc87-35f9-450e-8475-809343c44a05",
-   "company": "Tesla",
-   "title": "Software Engineer Intern - Integration Tools",
-   "url": "https://www.tesla.com/careers/search/job/293543",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1797908262000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797933615726
-  },
-  {
-   "key": "simplify:0af94a02-ac66-4fee-935b-05d008b6f28a",
-   "company": "Trimble",
-   "title": "Software Engineer",
-   "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Engineer_R57531",
-   "locations": [
-    "Westminster, CO"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797906972000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1797933615726
-  },
-  {
-   "key": "simplify:7318422d-42da-4f8a-8144-95e27d485c1f",
-   "company": "Seagate Technology",
-   "title": "Test Infrastructure Software Engineer",
-   "url": "https://seagatecareers.com/job/Longmont-Test-Infrastructure-Software-Engineer-(Early-Career)-CO-80501/1459917900/?ats=successfactors",
-   "locations": [
-    "Shakopee, MN",
-    "Longmont, CO"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1797905749000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 17,
-   "matchedWords": [
-    "infrastructure"
-   ],
-   "firstSeen": 1797908315954
   }
  ]
 }
