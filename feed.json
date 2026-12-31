@@ -1,6 +1,46 @@
 {
- "updatedAt": "2026-12-31T11:48:53.190Z",
+ "updatedAt": "2026-12-31T19:11:57.138Z",
  "jobs": [
+  {
+   "key": "simplify:ca29ace2-e4a1-40df-b003-db1e3737f374",
+   "company": "Shamrock Trading",
+   "title": "Analytics Engineer Intern",
+   "url": "https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664",
+   "locations": [
+    "Overland Park, KS"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798729744000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 14,
+   "matchedWords": [
+    "trading"
+   ],
+   "firstSeen": 1798744316170
+  },
+  {
+   "key": "simplify:90cc9561-ef65-4a4c-84a5-43a7c77327c5",
+   "company": "Red Hawk Technologies",
+   "title": "Entry Level AI Engineer",
+   "url": "https://redhawktechnologies.applytojob.com/apply/E2isXl5Fee/Entry-Level-AI-Engineer",
+   "locations": [
+    "Cincinnati, OH"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798732805000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798744316170
+  },
   {
    "key": "simplify:8a9c420a-dbfe-45f1-80ed-569791ba5bf2",
    "company": "MITRE",
@@ -5757,46 +5797,6 @@
    "score": 0,
    "matchedWords": [],
    "firstSeen": 1798062201768
-  },
-  {
-   "key": "simplify:8e0dafd5-3711-43fa-bbe8-8856ce9d0c60",
-   "company": "Starbucks",
-   "title": "Full Stack Engineer 1 - Data & AI Experience Engineering, Engineering",
-   "url": "https://starbucks.eightfold.ai/careers/job/481082499488",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1798040745000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 14,
-   "matchedWords": [
-    "full stack"
-   ],
-   "firstSeen": 1798044587667
-  },
-  {
-   "key": "simplify:ed86cfbf-d3f7-485a-bdf2-6e86427d28d3",
-   "company": "United Educators",
-   "title": "Data Engineer Intern",
-   "url": "https://www.ue.org/about-ue/careers/job-openings?gh_jid=5326313007",
-   "locations": [
-    "Bethesda, MD"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1798038741000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1798044587667
   }
  ]
 }
