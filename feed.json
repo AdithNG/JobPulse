@@ -1,6 +1,139 @@
 {
- "updatedAt": "2026-12-31T19:11:57.138Z",
+ "updatedAt": "2027-01-01T00:46:34.513Z",
  "jobs": [
+  {
+   "key": "simplify:98801d75-880d-40d0-b38d-3e2e373544cb",
+   "company": "Synopsys",
+   "title": "Technical-Engineering Intern",
+   "url": "https://synopsys.avature.net/careers/JobDetail/20046",
+   "locations": [
+    "Morrisville, NC"
+   ],
+   "term": "Summer 2027",
+   "roleType": "internship",
+   "stretch": true,
+   "sponsorship": "unknown",
+   "posted": 1798745957000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798764393492
+  },
+  {
+   "key": "simplify:93639a2f-fa8a-4b59-bf8f-2a2af24a68d7",
+   "company": "Greenheck Group",
+   "title": "Product Application Engineer Co-op",
+   "url": "https://greenheckgroup.myworkdayjobs.com/External/job/Schofield-WI/Product-Application-Engineer-Co-op-Opportunities_JR105141",
+   "locations": [
+    "Schofield, WI"
+   ],
+   "term": "Spring 2027",
+   "roleType": "co-op",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798747406000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798764393492
+  },
+  {
+   "key": "simplify:0f4e0eaf-020c-465c-b7e3-118e39a53384",
+   "company": "Northwestern Mutual",
+   "title": "Data Engineer 1",
+   "url": "https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Data-Engineer-I_JR-46561-1",
+   "locations": [
+    "Milwaukee, WI"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798746322000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798764393492
+  },
+  {
+   "key": "simplify:4e648930-915c-4ba3-845f-d0aa7f09d830",
+   "company": "AMETEK",
+   "title": "Junior Applications Development Engineer",
+   "url": "https://jobs.ametek.com/job/Wayne-Junior-Applications-Development-Engineer-NJ-07470/1462084900/?ats=successfactors",
+   "locations": [
+    "Wayne, NJ"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798758916000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798764393492
+  },
+  {
+   "key": "simplify:d01c76b4-234e-46df-b428-6158d345c91d",
+   "company": "HMSA",
+   "title": "Associate AI Engineer",
+   "url": "https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001245930006",
+   "locations": [
+    "Honolulu, HI"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798758722000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798764393492
+  },
+  {
+   "key": "simplify:63aeb6b8-ac78-405d-bcee-883c0951cf71",
+   "company": "Fortinet",
+   "title": "Early Careers: Applied AI Engineer",
+   "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587",
+   "locations": [
+    "Sunnyvale, CA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798761061000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798764393492
+  },
+  {
+   "key": "simplify:3db7fec6-aa39-4fcf-89f6-f9784349a457",
+   "company": "Medical Mutual of Ohio",
+   "title": "Software Developer 1",
+   "url": "https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=110cacb9-afdf-4c9c-a2ff-28df4cd84d42",
+   "locations": [
+    "Brooklyn, OH"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798762514000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798764393492
+  },
   {
    "key": "simplify:ca29ace2-e4a1-40df-b003-db1e3737f374",
    "company": "Shamrock Trading",
@@ -5659,140 +5792,6 @@
    "sponsorship": "unknown",
    "posted": 1798053843000,
    "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1798062201768
-  },
-  {
-   "key": "simplify:6e72cc56-34bb-49b8-ba79-ce2c25358c1e",
-   "company": "Samsung Research America",
-   "title": "Research Intern - Agentic Browser Research Engineer",
-   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1798056196000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1798062201768
-  },
-  {
-   "key": "simplify:e407ebe7-e89d-4adc-bbbf-239ed8bea3bd",
-   "company": "Vanguard",
-   "title": "Application Engineer 1",
-   "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/contractors_restricted/job/Malvern-PA/Application-Engineer---I_184851",
-   "locations": [
-    "Malvern, PA",
-    "Charlotte, NC"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1798053694000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1798062201768
-  },
-  {
-   "key": "simplify:5766048d-a362-4cec-98be-e313e4e6a838",
-   "company": "Siemens",
-   "title": "Software Engineer - C++ / Digital Logic Design",
-   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/534061",
-   "locations": [
-    "Burlington, MA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1798053121000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1798062201768
-  },
-  {
-   "key": "simplify:c92b03ed-74a4-4dfa-8a11-a94115e1a90a",
-   "company": "Intel",
-   "title": "GPU Software Development Engineer",
-   "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Folsom/GPU-Software-Development-Engineer_JR0290324",
-   "locations": [
-    "Folsom, CA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1798054974000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1798062201768
-  },
-  {
-   "key": "simplify:b5ee9f15-8ce7-4778-87fd-0e91c41303a1",
-   "company": "Cognitiv",
-   "title": "Machine Learning Engineer New Grad - Features",
-   "url": "https://job-boards.greenhouse.io/cognitiv/jobs/4567394009",
-   "locations": [
-    "San Mateo, CA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1798054398000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1798062201768
-  },
-  {
-   "key": "simplify:21513e3f-678b-43e5-bd4e-39383e77b871",
-   "company": "Datalab USA",
-   "title": "Production Programmer – Entry Level SQL Developer",
-   "url": "https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28/apply",
-   "locations": [
-    "Germantown, MD"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1798054216000,
-   "source": "SimplifyJobs new-grad",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1798062201768
-  },
-  {
-   "key": "simplify:3ceff15f-0648-481f-9be7-345057341b40",
-   "company": "GreatAmerica Financial Services",
-   "title": "Software Engineer 1",
-   "url": "https://greatamerica.wd12.myworkdayjobs.com/en-US/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1",
-   "locations": [
-    "Cedar Rapids, IA"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1798056929000,
-   "source": "SimplifyJobs new-grad",
    "fromAtsBoard": false,
    "score": 0,
    "matchedWords": [],
