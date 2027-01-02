@@ -1,6 +1,46 @@
 {
- "updatedAt": "2027-01-01T22:15:28.198Z",
+ "updatedAt": "2027-01-02T02:45:50.152Z",
  "jobs": [
+  {
+   "key": "simplify:c88207df-b92b-4bd8-b016-d13902b74c27",
+   "company": "WingSwept",
+   "title": "Full Stack Web Developer Intern",
+   "url": "https://wingswept.bamboohr.com/careers/10/",
+   "locations": [
+    "Garner, NC"
+   ],
+   "term": "Spring 2027",
+   "roleType": "internship",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798848541000,
+   "source": "SimplifyJobs internships",
+   "fromAtsBoard": false,
+   "score": 14,
+   "matchedWords": [
+    "full stack"
+   ],
+   "firstSeen": 1798857948606
+  },
+  {
+   "key": "simplify:9fcdcfa8-456c-406a-b2fb-c681aebf6bfd",
+   "company": "Flexi Software",
+   "title": "Junior Full-Stack Software Engineer",
+   "url": "https://flexisoftware.applytojob.com/apply/BYaRf7Kn1m/Junior-FullStack-Software-Engineer",
+   "locations": [
+    "Atlanta, GA"
+   ],
+   "term": "New Grad 2027",
+   "roleType": "new-grad",
+   "stretch": false,
+   "sponsorship": "unknown",
+   "posted": 1798856462000,
+   "source": "SimplifyJobs new-grad",
+   "fromAtsBoard": false,
+   "score": 0,
+   "matchedWords": [],
+   "firstSeen": 1798857948606
+  },
   {
    "key": "simplify:c593c83f-767e-418e-a4c1-2099e353db44",
    "company": "Adidas",
@@ -5751,44 +5791,6 @@
    "sponsorship": "unknown",
    "posted": 1798067907000,
    "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1798077587703
-  },
-  {
-   "key": "simplify:803ab087-6387-4851-9ff5-2027fd0ec429",
-   "company": "Adobe",
-   "title": "GTM AI Engineer Intern",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "term": "Summer 2027",
-   "roleType": "internship",
-   "stretch": true,
-   "sponsorship": "unknown",
-   "posted": 1798067553000,
-   "source": "SimplifyJobs internships",
-   "fromAtsBoard": false,
-   "score": 0,
-   "matchedWords": [],
-   "firstSeen": 1798077587703
-  },
-  {
-   "key": "simplify:ff8a0e8f-352d-4cc4-938c-b9973e245bef",
-   "company": "Genuine Parts Company",
-   "title": "Software Engineer 1",
-   "url": "https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Software-Engineer-I_R26_0000041860",
-   "locations": [
-    "Birmingham, AL"
-   ],
-   "term": "New Grad 2027",
-   "roleType": "new-grad",
-   "stretch": false,
-   "sponsorship": "unknown",
-   "posted": 1798067391000,
-   "source": "SimplifyJobs new-grad",
    "fromAtsBoard": false,
    "score": 0,
    "matchedWords": [],
